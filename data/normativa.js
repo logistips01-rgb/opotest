@@ -2,7 +2,7 @@
    Fecha de la última comprobación de la normativa y fecha de la última
    modificación de cada norma según el BOE consolidado. */
 window.NORMATIVA = {
- "comprobado": "2026-11-01",
+ "comprobado": "2026-12-01",
  "normas": [
   {
    "nombre": "Constitución Española",
@@ -37,7 +37,7 @@ window.NORMATIVA = {
   {
    "nombre": "Ley 9/2017, de Contratos del Sector Público (LCSP)",
    "id": "BOE-A-2017-12902",
-   "ultima": "2026-04-09"
+   "ultima": "2026-11-21"
   },
   {
    "nombre": "Ley 7/1985, Reguladora de las Bases del Régimen Local (LBRL)",
@@ -102,7 +102,7 @@ window.NORMATIVA = {
   {
    "nombre": "RDLeg 5/2015, Estatuto Básico del Empleado Público (TREBEP)",
    "id": "BOE-A-2015-11719",
-   "ultima": "2026-10-03"
+   "ultima": "2026-11-25"
   },
   {
    "nombre": "DLeg 1/2014, Ley de Urbanismo de Aragón (TRLUA)",

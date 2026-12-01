@@ -1,0 +1,402 @@
+[
+  {
+    "tema": 17,
+    "q": "Según el art. 48.a) del TREBEP, en caso de fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad o afinidad, el permiso será de:",
+    "accion": "respuesta",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 48 a bis) (antes, art. 48 a), párrafo tercero)",
+    "nuevo": {
+      "q": "Según el art. 48 a bis) del TREBEP, en caso de fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad, el permiso será de:",
+      "options": [
+        "Diez días hábiles, cualquiera que sea la localidad del suceso",
+        "Tres días hábiles en la misma localidad y cinco en distinta localidad",
+        "Cinco días hábiles en la misma localidad y diez en distinta localidad",
+        "Quince días hábiles, cualquiera que sea la localidad del suceso"
+      ],
+      "correct": 0,
+      "exp": "La letra a bis) del art. 48 TREBEP, añadida por el Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), dispone: «Por fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad, diez días hábiles». No distingue según la localidad. Los tres días hábiles en la misma localidad y cinco en distinta localidad corresponden ahora al fallecimiento de un familiar de primer grado de afinidad o de segundo grado de consanguinidad o afinidad. El permiso puede iniciarse en cualquier momento dentro de las cuatro semanas posteriores al fallecimiento y, si las necesidades del servicio lo permiten, disfrutarse de forma discontinua. Hasta el 25 de noviembre de 2026, el art. 48 a) daba tres días hábiles (cinco en distinta localidad) por el primer grado de consanguinidad o afinidad, y dos (cuatro) por el segundo grado.",
+      "fuente": "Art. 48 a bis) TREBEP (RDLeg 5/2015), añadida por el art. 2.1 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Tres días hábiles en la misma localidad y cinco en distinta localidad",
+    "ahora_respuesta": "Diez días hábiles, cualquiera que sea la localidad del suceso",
+    "motivo": "La pregunta enseñaba la regla derogada (3/5 días para todo el primer grado). Desde el 26-11-2026 el fallecimiento pasa a la letra a bis): 10 días hábiles para cónyuge, pareja y primer grado de consanguinidad; el primer grado de afinidad queda con 3/5. El enunciado ya no puede agrupar consanguinidad y afinidad.",
+    "resumen": "Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación), el permiso por fallecimiento del cónyuge, la pareja de hecho o un familiar de primer grado de consanguinidad es de diez días hábiles, sin distinguir localidad; para el primer grado de afinidad y el segundo grado, tres días hábiles (cinco en otra localidad). Puede empezarse dentro de las cuatro semanas siguientes.",
+    "cita": "«a bis) Por fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad, diez días hábiles. En el caso de fallecimiento de familiar de primer grado de afinidad o de segundo grado de consanguinidad o afinidad, el permiso será de tres días hábiles cuando se produzca en la misma localidad y de cinco días hábiles cuando sea en distinta localidad. El ejercicio del permiso por fallecimiento podrá iniciarse a voluntad del personal funcionario en cualquier momento dentro de las cuatro semanas posteriores a la fecha del fallecimiento. El disfrute de este permiso se podrá realizar también de forma discontinua, siempre que las necesidades del servicio lo permitan, iniciándolo dentro del mismo periodo de referencia de cuatro semanas, a contar desde la fecha del fallecimiento.» (art. 48 a bis) TREBEP; RDL 42/2026, art. 2.1) / «El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».» (RDL 42/2026, disp. final 5.ª; BOE núm. 293, de 25/11/2026)",
+    "ref": "17.382",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 48.f) del TREBEP, la sustitución del tiempo de lactancia por un permiso retribuido que acumule en jornadas completas el tiempo correspondiente podrá disfrutarse:",
+    "accion": "respuesta",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 48 f), párrafo tercero",
+    "nuevo": {
+      "q": "Según el art. 48.f) del TREBEP, la sustitución del tiempo de lactancia por un permiso retribuido que acumule en jornadas completas el tiempo correspondiente podrá disfrutarse, respecto del permiso por nacimiento o por adopción, guarda o acogimiento:",
+      "options": [
+        "Solo durante las seis semanas de descanso obligatorio inmediatamente posteriores al hecho causante",
+        "Una vez finalizados el descanso obligatorio y el acumulado o interrumpido, incluidas sus ampliaciones",
+        "En cualquier momento antes de que el hijo o la hija cumpla los doce meses de edad",
+        "Solo una vez agotadas también las semanas de cuidado del menor, que pueden llegar a los ocho años"
+      ],
+      "correct": 1,
+      "exp": "El art. 48.f), párrafo tercero, TREBEP, en la redacción del Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), dispone: «Esta modalidad se podrá disfrutar únicamente una vez finalizados los periodos previstos en los ordinales 1.º y 2.º de las letras a) y b) del apartado 1 del artículo 49, incluidas, en su caso, sus ampliaciones». Esos ordinales son el descanso obligatorio de seis semanas y el descanso acumulado o interrumpido. No hace falta esperar a que se agoten las semanas de cuidado del menor (ordinal 3.º), que pueden disfrutarse hasta que cumpla ocho años; y no cabe ni durante el descanso obligatorio ni en cualquier momento. Hasta el 25 de noviembre de 2026 se podía disfrutar «únicamente a partir de la finalización del permiso por nacimiento, adopción, guarda, acogimiento o del progenitor diferente de la madre biológica respectivo».",
+      "fuente": "Art. 48.f), párrafo tercero, TREBEP (RDLeg 5/2015), redacción dada por el art. 2.1 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Solo a partir de la finalización del permiso por nacimiento, adopción o acogimiento",
+    "ahora_respuesta": "Una vez finalizados el descanso obligatorio y el acumulado o interrumpido, incluidas sus ampliaciones",
+    "motivo": "La respuesta marcada («a partir de la finalización del permiso por nacimiento, adopción o acogimiento») era la redacción anterior. Ahora basta con que terminen los ordinales 1.º y 2.º del art. 49.1.a) y b); las semanas de cuidado del menor (3.º) no cuentan.",
+    "resumen": "Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación), la lactancia acumulada en jornadas completas se disfruta una vez terminados el descanso obligatorio y el descanso acumulado o interrumpido del permiso por nacimiento o adopción, sin esperar a las semanas de cuidado del menor.",
+    "cita": "«Se podrá solicitar la sustitución del tiempo de lactancia por un permiso retribuido que acumule en jornadas completas el tiempo correspondiente. Esta modalidad se podrá disfrutar únicamente una vez finalizados los periodos previstos en los ordinales 1.º y 2.º de las letras a) y b) del apartado 1 del artículo 49, incluidas, en su caso, sus ampliaciones.» (art. 48 f) TREBEP; RDL 42/2026, art. 2.1) / «1.º Descanso obligatorio: seis semanas ininterrumpidas [...] 2.º Descanso acumulado o interrumpido: once semanas, veintidós en el caso de monoparentalidad [...] 3.º Cuidado del menor: tres semanas, seis en el caso de monoparentalidad, [...] hasta que el hijo o la hija cumpla los ocho años.» (art. 49.1.a) TREBEP) / «El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».» (RDL 42/2026, disp. final 5.ª; BOE núm. 293, de 25/11/2026)",
+    "ref": "17.383",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 48.i) del TREBEP, para atender el cuidado de un familiar de primer grado por razones de enfermedad muy grave, el funcionario puede solicitar una reducción de jornada:",
+    "accion": "explicacion",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 48 i)",
+    "nuevo": {
+      "exp": "El art. 48.i) TREBEP, en la redacción del Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), que en esta letra solo añade una coma, reconoce el derecho a solicitar «una reducción de hasta el cincuenta por ciento de la jornada laboral, con carácter retribuido, por razones de enfermedad muy grave, y por el plazo máximo de un mes». Si hay más de un titular por el mismo hecho causante, pueden prorratear la reducción respetando ese mes. La reducción «de al menos la mitad» sin límite de un mes corresponde al permiso por hijo con cáncer o enfermedad grave del art. 49.1.e)."
+    },
+    "antes_respuesta": "De hasta el cincuenta por ciento, con carácter retribuido y por un plazo máximo de un mes",
+    "ahora_respuesta": "De hasta el cincuenta por ciento, con carácter retribuido y por un plazo máximo de un mes",
+    "motivo": "Cita literal: la nueva redacción del art. 48 añade una coma («enfermedad muy grave, y por el plazo») y el permiso por hijo con cáncer está ahora en el art. 49.1.e). Respuesta y enunciado sin cambios.",
+    "resumen": "Sin cambio de fondo: la reducción de jornada retribuida de hasta el 50 % por enfermedad muy grave de un familiar de primer grado sigue siendo de un mes como máximo. Se ajusta la cita a la redacción del RDL 42/2026.",
+    "cita": "«i) Por ser preciso atender el cuidado de un familiar de primer grado, el funcionario tendrá derecho a solicitar una reducción de hasta el cincuenta por ciento de la jornada laboral, con carácter retribuido, por razones de enfermedad muy grave, y por el plazo máximo de un mes.» (art. 48 i) TREBEP; RDL 42/2026, art. 2.1)",
+    "ref": "17.341",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.a) del TREBEP, en el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso por nacimiento para la madre biológica tiene una duración de:",
+    "accion": "respuesta",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.1.a), párrafo segundo",
+    "nuevo": {
+      "q": "Según el art. 49.1.a) del TREBEP, en el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso por nacimiento tiene una duración de:",
+      "options": [
+        "Veinte semanas",
+        "Treinta y dos semanas",
+        "Treinta y ocho semanas",
+        "Treinta y cuatro semanas"
+      ],
+      "correct": 3,
+      "exp": "El art. 49.1.a) TREBEP, en la redacción del Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), da a la madre biológica y al progenitor diferente de la madre biológica un permiso por nacimiento de veinte semanas a cada uno, y añade: «En el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso será de treinta y cuatro semanas». Las veinte semanas son la duración general. Hasta el 25 de noviembre de 2026 eran diecinueve semanas y, en monoparentalidad, treinta y dos. Según la disposición transitoria única del Real Decreto-ley, la ampliación se aplica a los nacimientos producidos desde el 26 de noviembre de 2026, y las semanas añadidas pueden solicitarse a partir del 1 de marzo de 2027.",
+      "fuente": "Art. 49.1.a), párrafo segundo, TREBEP (RDLeg 5/2015), redacción dada por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Treinta y dos semanas",
+    "ahora_respuesta": "Treinta y cuatro semanas",
+    "motivo": "La duración en monoparentalidad pasa de 32 a 34 semanas. Además, la letra a) ya no es solo de la madre biológica: el art. 49 se reestructura en apartados 1 y 2.",
+    "resumen": "Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación), el permiso por nacimiento en monoparentalidad es de treinta y cuatro semanas (antes, treinta y dos). Se aplica a los nacimientos desde esa fecha; la ampliación puede pedirse desde el 1 de marzo de 2027.",
+    "cita": "«a) Permiso por nacimiento, que comprende el parto y el cuidado de menor: la madre biológica y el progenitor diferente de la madre biológica tendrán derecho cada uno a un permiso de una duración de veinte semanas, que se disfrutarán de acuerdo con lo establecido en el presente artículo. En el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso será de treinta y cuatro semanas.» (art. 49.1.a) TREBEP; RDL 42/2026, art. 2.2) / «La regulación introducida [...] en el artículo 49.1.a) y b) y 2 del texto refundido de la Ley del Estatuto Básico del Empleado Público, respecto de la semana adicional, dos semanas adicionales en el caso de monoparentalidad, [...] será de aplicación a los hechos causantes producidos a partir de la entrada en vigor de esta norma. El disfrute de dicha semana o semanas [...] podrá solicitarse a partir del 1 de marzo de 2027 [...]» (RDL 42/2026, disp. transitoria única) / «El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».» (RDL 42/2026, disp. final 5.ª; BOE núm. 293, de 25/11/2026)",
+    "ref": "17.344",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.a) del TREBEP, del permiso por nacimiento para la madre biológica son obligatorias y deben disfrutarse a jornada completa:",
+    "accion": "enunciado",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.1.a), ordinal 1.º, y 49.2, regla 2.ª",
+    "nuevo": {
+      "q": "Según el art. 49.1.a) del TREBEP, del permiso por nacimiento de cada progenitor son obligatorias y deben disfrutarse a jornada completa:",
+      "exp": "El art. 49.1.a) TREBEP, en la redacción del Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), distribuye así el permiso por nacimiento de cada progenitor: «1.º Descanso obligatorio: seis semanas ininterrumpidas inmediatamente posteriores al parto, que serán obligatorias y habrán de disfrutarse a jornada completa»; 2.º descanso acumulado o interrumpido de once semanas (veintidós en monoparentalidad), hasta que el hijo o la hija cumpla doce meses, y 3.º cuidado del menor, tres semanas (seis en monoparentalidad), hasta que cumpla ocho años. Solo el primer tramo es obligatorio, y la regla 2.ª del art. 49.2 lo repite. Hasta el 25 de noviembre de 2026 el tercer tramo era de dos semanas (cuatro en monoparentalidad).",
+      "fuente": "Art. 49.1.a), ordinal 1.º, TREBEP (RDLeg 5/2015), redacción dada por el art. 2.2 del RDL 42/2026, de 24 de noviembre; art. 49.2, regla 2.ª"
+    },
+    "antes_respuesta": "Las seis semanas ininterrumpidas inmediatamente posteriores al parto",
+    "ahora_respuesta": "Las seis semanas ininterrumpidas inmediatamente posteriores al parto",
+    "motivo": "La respuesta sigue valiendo, pero el enunciado hablaba del permiso «para la madre biológica» (ahora la letra a) es el permiso por nacimiento de ambos progenitores) y la explicación citaba literalmente la redacción anterior y daba dos semanas (cuatro) al tercer tramo, que ahora es de tres (seis).",
+    "resumen": "Sin cambio en la respuesta: las seis semanas posteriores al parto siguen siendo obligatorias. Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) la regla vale para el permiso por nacimiento de cada progenitor y las semanas de cuidado del menor pasan de dos a tres (de cuatro a seis en monoparentalidad).",
+    "cita": "«1.º Descanso obligatorio: seis semanas ininterrumpidas inmediatamente posteriores al parto, que serán obligatorias y habrán de disfrutarse a jornada completa. 2.º Descanso acumulado o interrumpido: once semanas, veintidós en el caso de monoparentalidad, [...] hasta que el hijo o la hija cumpla doce meses. 3.º Cuidado del menor: tres semanas, seis en el caso de monoparentalidad, [...] hasta que el hijo o la hija cumpla los ocho años.» (art. 49.1.a) TREBEP) / «2.ª Las seis semanas de descanso obligatorio previstas en el ordinal 1.º de las letras a) y b) del apartado 1 deberán disfrutarse ininterrumpidas tras el hecho causante y a jornada completa.» (art. 49.2 TREBEP; RDL 42/2026, art. 2.2)",
+    "ref": "17.345",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.c) del TREBEP, el permiso del progenitor diferente de la madre biológica por nacimiento, guarda con fines de adopción, acogimiento o adopción de un hijo o hija tendrá, con carácter general, una duración de:",
+    "accion": "respuesta",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.1.a), párrafo primero (antes, art. 49.c))",
+    "nuevo": {
+      "q": "Según el art. 49.1.a) del TREBEP, el permiso por nacimiento del progenitor diferente de la madre biológica tendrá, con carácter general, una duración de:",
+      "options": [
+        "Veinte semanas",
+        "Dieciséis semanas",
+        "Diecinueve semanas",
+        "Veintiséis semanas"
+      ],
+      "correct": 0,
+      "exp": "Desde el Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), el art. 49.1.a) TREBEP regula en un solo permiso por nacimiento el de la madre biológica y el del progenitor diferente: «la madre biológica y el progenitor diferente de la madre biológica tendrán derecho cada uno a un permiso de una duración de veinte semanas». En monoparentalidad son treinta y cuatro. Hasta el 25 de noviembre de 2026, el permiso del progenitor diferente estaba en la letra c) y duraba diecinueve semanas (treinta y dos en monoparentalidad). Según la disposición transitoria única del Real Decreto-ley, la semana añadida se aplica a los nacimientos producidos desde el 26 de noviembre de 2026 y puede solicitarse a partir del 1 de marzo de 2027.",
+      "fuente": "Art. 49.1.a), párrafo primero, TREBEP (RDLeg 5/2015), redacción dada por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Diecinueve semanas",
+    "ahora_respuesta": "Veinte semanas",
+    "motivo": "La duración pasa de 19 a 20 semanas y el permiso deja de estar en la letra c), que ahora es el permiso parental.",
+    "resumen": "Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación), el permiso por nacimiento del progenitor diferente de la madre biológica es de veinte semanas (antes, diecinueve) y está en el art. 49.1.a), junto con el de la madre biológica.",
+    "cita": "«a) Permiso por nacimiento, que comprende el parto y el cuidado de menor: la madre biológica y el progenitor diferente de la madre biológica tendrán derecho cada uno a un permiso de una duración de veinte semanas, que se disfrutarán de acuerdo con lo establecido en el presente artículo.» (art. 49.1.a) TREBEP; RDL 42/2026, art. 2.2) / «La regulación introducida [...] en el artículo 49.1.a) y b) y 2 del texto refundido de la Ley del Estatuto Básico del Empleado Público, respecto de la semana adicional, dos semanas adicionales en el caso de monoparentalidad, [...] será de aplicación a los hechos causantes producidos a partir de la entrada en vigor de esta norma. El disfrute de dicha semana o semanas [...] podrá solicitarse a partir del 1 de marzo de 2027 [...]» (RDL 42/2026, disp. transitoria única) / «El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».» (RDL 42/2026, disp. final 5.ª; BOE núm. 293, de 25/11/2026)",
+    "ref": "17.386",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.a) del TREBEP, en los casos de parto prematuro o en que el neonato deba permanecer hospitalizado a continuación del parto, el permiso por nacimiento para la madre biológica se ampliará en tantos días como el neonato se encuentre hospitalizado, con un máximo de:",
+    "accion": "explicacion",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.1.a), párrafo tercero",
+    "nuevo": {
+      "exp": "El art. 49.1.a), párrafo tercero, TREBEP dispone que en esos casos «este permiso se ampliará en tantos días como el neonato se encuentre hospitalizado, con un máximo de trece semanas adicionales». Desde el Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), la letra a) del apartado 1 regula en un solo permiso por nacimiento el de la madre biológica y el del progenitor diferente, así que esta ampliación vale para los dos. Hasta el 25 de noviembre de 2026 la regla figuraba en la letra a) y se repetía en la letra c).",
+      "fuente": "Art. 49.1.a), párrafo tercero, TREBEP (RDLeg 5/2015), redacción dada por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Trece semanas adicionales",
+    "ahora_respuesta": "Trece semanas adicionales",
+    "motivo": "La respuesta (trece semanas) no cambia, pero la explicación decía que la misma regla figura en el art. 49.c), que ahora regula el permiso parental.",
+    "resumen": "Sin cambio en la respuesta: la ampliación por parto prematuro u hospitalización del neonato sigue siendo de hasta trece semanas. Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) está en el art. 49.1.a) y vale para el permiso por nacimiento de ambos progenitores.",
+    "cita": "«En los casos de parto prematuro y en aquellos en que, por cualquier otra causa, el neonato deba permanecer hospitalizado a continuación del parto, este permiso se ampliará en tantos días como el neonato se encuentre hospitalizado, con un máximo de trece semanas adicionales.» (art. 49.1.a) TREBEP; RDL 42/2026, art. 2.2)",
+    "ref": "17.387",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.a) del TREBEP, en el supuesto de discapacidad del hijo o hija, el permiso por nacimiento se ampliará:",
+    "accion": "respuesta",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.2, regla 1.ª (antes, art. 49.a), párrafo quinto)",
+    "nuevo": {
+      "q": "Según el art. 49.2 del TREBEP, en el supuesto de discapacidad del hijo o hija en el nacimiento, cuando hay dos personas progenitoras, el permiso por nacimiento tiene una duración adicional de:",
+      "options": [
+        "Dos semanas en total, ambas solo para la madre biológica",
+        "Dos semanas para cada una de las personas progenitoras, cuatro en total",
+        "Dos semanas en total, una para cada una de las personas progenitoras",
+        "Cuatro semanas en total, todas solo para la madre biológica"
+      ],
+      "correct": 2,
+      "exp": "La regla 1.ª del art. 49.2 TREBEP, introducida por el Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), dispone que en el supuesto de discapacidad del hijo o hija el permiso por nacimiento o por adopción, guarda o acogimiento «tendrá una duración adicional de dos semanas, una para cada una de las personas progenitoras, adoptantes, acogedores o guardadores». Son dos semanas en total, no dos para cada una, y no se reservan a la madre biológica. Si hay una única persona progenitora, puede disfrutar de las ampliaciones completas. Hasta el 25 de noviembre de 2026 el art. 49.a) decía que el permiso «se ampliará para ambos progenitores en dos semanas más»; la nueva redacción precisa que es una semana para cada uno.",
+      "fuente": "Art. 49.2, regla 1.ª, TREBEP (RDLeg 5/2015), añadida por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Para ambos progenitores, en dos semanas más",
+    "ahora_respuesta": "Dos semanas en total, una para cada una de las personas progenitoras",
+    "motivo": "La regla pasa a la regla 1.ª del nuevo art. 49.2 y su texto cambia: «duración adicional de dos semanas, una para cada una de las personas progenitoras». La opción marcada reproducía el texto anterior («para ambos progenitores, en dos semanas más»), que ahora admite la lectura falsa de dos semanas para cada uno.",
+    "resumen": "Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación), la ampliación por discapacidad del hijo está en el art. 49.2: dos semanas adicionales en total, una para cada progenitor; si solo hay uno, las disfruta completas.",
+    "cita": "«1.ª En el supuesto de discapacidad del hijo o hija en el nacimiento, adopción, en situación de guarda con fines de adopción o de acogimiento, el permiso a que se refieren las letras a) y b) del apartado 1 tendrá una duración adicional de dos semanas, una para cada una de las personas progenitoras, adoptantes, acogedores o guardadores. [...] En caso de haber una única persona progenitora, adoptante, acogedora o guardadora, esta podrá disfrutar de las ampliaciones completas previstas en este apartado para el caso de familias con dos personas progenitoras, adoptantes, acogedoras o guardadoras.» (art. 49.2 TREBEP; RDL 42/2026, art. 2.2) / «El presente real decreto-ley entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».» (RDL 42/2026, disp. final 5.ª; BOE núm. 293, de 25/11/2026)",
+    "ref": "17.388",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.a) del TREBEP, en el caso del disfrute interrumpido del permiso por nacimiento para la madre biológica, para cada período de disfrute se requerirá:",
+    "accion": "enunciado",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.2, regla 3.ª (antes, art. 49.a), b) y c))",
+    "nuevo": {
+      "q": "Según el art. 49.2 del TREBEP, en el caso del disfrute interrumpido del permiso por nacimiento o por adopción, guarda o acogimiento, para cada período de disfrute se requerirá:",
+      "exp": "La regla 3.ª del art. 49.2 TREBEP, en la redacción del Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), dispone: «En el caso del disfrute interrumpido del permiso previsto en los ordinales 2.º y 3.º de las letras a) y b) del apartado 1, se requerirá, para cada período de disfrute, un preaviso de al menos quince días y se realizará por semanas completas». Hasta el 25 de noviembre de 2026 la misma regla se repetía en las letras a), b) y c) del art. 49.",
+      "fuente": "Art. 49.2, regla 3.ª, TREBEP (RDLeg 5/2015), añadida por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Un preaviso de al menos quince días, y se realizará por semanas completas",
+    "ahora_respuesta": "Un preaviso de al menos quince días, y se realizará por semanas completas",
+    "motivo": "La respuesta (preaviso de quince días, por semanas completas) sigue valiendo, pero la regla está ahora en el art. 49.2, regla 3.ª; la explicación citaba un texto que ya no es literal y decía que la regla se repite en la letra c), que ahora es el permiso parental.",
+    "resumen": "Sin cambio en la respuesta: el disfrute interrumpido del permiso por nacimiento o adopción exige un preaviso de al menos quince días y se hace por semanas completas. Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) la regla está en el art. 49.2.",
+    "cita": "«3.ª En el caso del disfrute interrumpido del permiso previsto en los ordinales 2.º y 3.º de las letras a) y b) del apartado 1, se requerirá, para cada período de disfrute, un preaviso de al menos quince días y se realizará por semanas completas.» (art. 49.2 TREBEP; RDL 42/2026, art. 2.2)",
+    "ref": "17.389",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.a) del TREBEP, en caso de fallecimiento de la madre, el otro progenitor:",
+    "accion": "enunciado",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.2, regla 6.ª (antes, art. 49.a))",
+    "nuevo": {
+      "q": "Según el art. 49.2 del TREBEP, en caso de fallecimiento de la madre biológica, el otro progenitor:",
+      "exp": "La regla 6.ª del art. 49.2 TREBEP, en la redacción del Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), dispone: «En caso de fallecimiento de uno de los progenitores, adoptantes, acogedores o guardadores, el otro progenitor, adoptante, acogedor o guardador podrá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso». Aunque el permiso por nacimiento «constituye un derecho individual de cada progenitor sin que pueda transferirse su ejercicio», el precepto prevé expresamente este supuesto, sin limitarlo al descanso obligatorio ni a un número máximo de semanas. Hasta el 25 de noviembre de 2026 la regla estaba en el art. 49.a), para el fallecimiento de la madre, y en la letra c), para el del progenitor distinto de la madre biológica.",
+      "fuente": "Art. 49.2, regla 6.ª, TREBEP (RDLeg 5/2015), añadida por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Podrá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso",
+    "ahora_respuesta": "Podrá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso",
+    "motivo": "La respuesta sigue valiendo, pero la regla está ahora en el art. 49.2, regla 6.ª, y es una sola para el fallecimiento de cualquiera de los progenitores, adoptantes, acogedores o guardadores (antes estaba repartida entre las letras a) y c)). La explicación citaba literalmente el texto anterior y decía que el permiso es un derecho individual «de la madre biológica».",
+    "resumen": "Sin cambio en la respuesta: si fallece la madre, el otro progenitor puede usar la totalidad o lo que reste del permiso. Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) la regla está en el art. 49.2 y vale para el fallecimiento de cualquiera de los progenitores, adoptantes, acogedores o guardadores.",
+    "cita": "«6.ª En caso de fallecimiento de uno de los progenitores, adoptantes, acogedores o guardadores, el otro progenitor, adoptante, acogedor o guardador podrá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso.» (art. 49.2 TREBEP) / «Este permiso, constituye un derecho individual de cada progenitor sin que pueda transferirse su ejercicio.» (art. 49.1.a) TREBEP; RDL 42/2026, art. 2.2)",
+    "ref": "17.390",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49 del TREBEP, durante el disfrute del permiso por nacimiento, por adopción, guarda o acogimiento o del progenitor diferente de la madre biológica, ¿se podrá participar en los cursos de formación que convoque la Administración?",
+    "accion": "enunciado",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.2, regla 5.ª (antes, art. 49.a), b) y c))",
+    "nuevo": {
+      "q": "Según el art. 49.2 del TREBEP, durante el disfrute del permiso por nacimiento o por adopción, guarda con fines de adopción o acogimiento, ¿se podrá participar en los cursos de formación que convoque la Administración?",
+      "exp": "La regla 5.ª del art. 49.2 TREBEP, en la redacción del Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), dispone: «Durante el disfrute de este permiso, una vez finalizado el período de descanso obligatorio, se podrá participar en los cursos de formación que convoque la Administración». Durante las seis semanas de descanso obligatorio no cabe, y después no hay más límite temporal que ese. Hasta el 25 de noviembre de 2026 la regla se repetía en las letras a), b) y c) del art. 49.",
+      "fuente": "Art. 49.2, regla 5.ª, TREBEP (RDLeg 5/2015), añadida por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Sí, una vez finalizado el período de descanso obligatorio",
+    "ahora_respuesta": "Sí, una vez finalizado el período de descanso obligatorio",
+    "motivo": "La respuesta sigue valiendo, pero la explicación atribuía la regla a las letras a), b) y c) del art. 49; ahora está en el art. 49.2, regla 5.ª, y la letra c) es el permiso parental. El enunciado mencionaba como permiso aparte el «del progenitor diferente de la madre biológica», que ahora forma parte del permiso por nacimiento.",
+    "resumen": "Sin cambio en la respuesta: se puede participar en cursos de formación una vez finalizado el descanso obligatorio. Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) la regla está en el art. 49.2.",
+    "cita": "«5.ª Durante el disfrute de este permiso, una vez finalizado el período de descanso obligatorio, se podrá participar en los cursos de formación que convoque la Administración.» (art. 49.2 TREBEP; RDL 42/2026, art. 2.2)",
+    "ref": "17.391",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.b) del TREBEP, cuando en la adopción o el acogimiento internacional sea necesario el desplazamiento previo de los progenitores al país de origen del adoptado, se tiene derecho, además, a un permiso de:",
+    "accion": "enunciado",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.1.b)",
+    "nuevo": {
+      "q": "Según el art. 49.1.b) del TREBEP, cuando en la adopción o el acogimiento internacional sea necesario el desplazamiento previo de los adoptantes, guardadores o acogedores al país de origen del adoptado, se tiene derecho, además, a un permiso de:",
+      "exp": "El art. 49.1.b) TREBEP, en la redacción del Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), dispone: «Si fuera necesario el desplazamiento previo de los adoptantes, guardadores o acogedores al país de origen del adoptado, en los casos de adopción o acogimiento internacional, se tendrá derecho, además, a un permiso de hasta dos meses de duración, percibiendo durante este periodo exclusivamente las retribuciones básicas». Antes decía «de los progenitores». Las cuatro semanas son otra regla: en ese mismo supuesto, el permiso por adopción, guarda o acogimiento puede iniciarse hasta cuatro semanas antes de la resolución judicial o la decisión administrativa o judicial. Durante los dos meses no se cobran las retribuciones íntegras.",
+      "fuente": "Art. 49.1.b) TREBEP (RDLeg 5/2015), redacción dada por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Hasta dos meses, percibiendo solo las retribuciones básicas",
+    "ahora_respuesta": "Hasta dos meses, percibiendo solo las retribuciones básicas",
+    "motivo": "Cambio de forma. La respuesta no cambia (dos meses, solo retribuciones básicas), pero el texto nuevo dice «desplazamiento previo de los adoptantes, guardadores o acogedores» donde antes decía «de los progenitores», y la letra b) está ahora en el apartado 1.",
+    "resumen": "Sin cambio en la respuesta: en la adopción o el acogimiento internacional hay, además, un permiso de hasta dos meses con solo las retribuciones básicas. Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) la ley habla de «adoptantes, guardadores o acogedores».",
+    "cita": "«Si fuera necesario el desplazamiento previo de los adoptantes, guardadores o acogedores al país de origen del adoptado, en los casos de adopción o acogimiento internacional, se tendrá derecho, además, a un permiso de hasta dos meses de duración, percibiendo durante este periodo exclusivamente las retribuciones básicas.» (art. 49.1.b) TREBEP; RDL 42/2026, art. 2.2)",
+    "ref": "17.359",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.g) del TREBEP, el permiso parental para el cuidado de hijo, hija o menor acogido por tiempo superior a un año, hasta que el menor cumpla ocho años:",
+    "accion": "enunciado",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.1.c) (antes, art. 49.g))",
+    "nuevo": {
+      "q": "Según el art. 49.1.c) del TREBEP, el permiso parental para el cuidado de hijo, hija o menor acogido por tiempo superior a un año, hasta que el menor cumpla ocho años:",
+      "exp": "Desde el Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), el permiso parental está en la letra c) del apartado 1 del art. 49 TREBEP (antes, letra g), con el mismo contenido. El permiso «no tendrá carácter retribuido y tendrá una duración no superior a ocho semanas, continuas o discontinuas». Puede disfrutarse a tiempo completo o parcial si las necesidades del servicio lo permiten, y su inicio y fin se comunican con quince días de antelación, por semanas completas.",
+      "fuente": "Art. 49.1.c) TREBEP (RDLeg 5/2015), antes art. 49.g); reubicado por el art. 2.2 del RDL 42/2026, de 24 de noviembre",
+      "options": [
+        "Es retribuido y su duración no puede superar ocho semanas, continuas o discontinuas",
+        "No tiene carácter retribuido y su duración no puede superar ocho semanas, continuas o discontinuas",
+        "No tiene carácter retribuido y su duración no puede superar dieciséis semanas, continuas o discontinuas",
+        "Es retribuido en sus dos primeras semanas y su duración no puede superar doce semanas"
+      ]
+    },
+    "antes_respuesta": "No tiene carácter retribuido y su duración no puede superar ocho semanas, continuas o discontinuas",
+    "ahora_respuesta": "No tiene carácter retribuido y su duración no puede superar ocho semanas, continuas o discontinuas",
+    "motivo": "El art. 49 ya no tiene letra g): el permiso parental pasa a ser la letra c) del apartado 1, con el mismo texto. La respuesta no cambia.",
+    "resumen": "Sin cambio en la respuesta: el permiso parental sigue siendo no retribuido y de hasta ocho semanas. Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) está en el art. 49.1.c) (antes, 49.g).",
+    "cita": "«c) Permiso parental para el cuidado de hijo, hija o menor acogido por tiempo superior a un año, hasta el momento en que el menor cumpla ocho años: no tendrá carácter retribuido y tendrá una duración no superior a ocho semanas, continuas o discontinuas, podrá disfrutarse a tiempo completo, o en régimen de jornada a tiempo parcial, cuando las necesidades del servicio lo permitan y conforme a los términos que reglamentariamente se establezcan.» (art. 49.1.c) TREBEP; RDL 42/2026, art. 2.2)",
+    "ref": "17.347",
+    "revisor": "aprobada con cambios: se alargan dos distractores (índices 0 y 2) para que la opción correcta deje de ser claramente la más larga (98 caracteres frente a 85, 77 y 57); la correcta, su índice (1) y el resto de la entrada no cambian"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.g) del TREBEP, cuando concurran en ambas personas progenitoras las circunstancias para tener derecho al permiso parental por el mismo sujeto y hecho causante, y su disfrute en el período solicitado altere seriamente el correcto funcionamiento de la unidad en la que ambas presten servicios, la Administración podrá:",
+    "accion": "enunciado",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.1.c), párrafo cuarto (antes, art. 49.g))",
+    "nuevo": {
+      "q": "Según el art. 49.1.c) del TREBEP, cuando concurran en ambas personas progenitoras las circunstancias para tener derecho al permiso parental por el mismo sujeto y hecho causante, y su disfrute en el período solicitado altere seriamente el correcto funcionamiento de la unidad en la que ambas presten servicios, la Administración podrá:",
+      "exp": "El art. 49.1.c), párrafo cuarto, TREBEP dispone que en ese caso la unidad de la administración «podrá aplazar la concesión del permiso por un período razonable, justificándolo por escrito y después de haber ofrecido una alternativa de disfrute más flexible». No permite denegarlo ni reducir su duración, y el aplazamiento exige justificación escrita. Hasta el 25 de noviembre de 2026 el permiso parental era la letra g) del art. 49; el Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026), lo ha pasado a la letra c) del apartado 1 sin cambiar el texto de este párrafo.",
+      "fuente": "Art. 49.1.c), párrafo cuarto, TREBEP (RDLeg 5/2015), antes art. 49.g); reubicado por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Aplazarlo un período razonable, justificándolo por escrito tras ofrecer una alternativa más flexible",
+    "ahora_respuesta": "Aplazarlo un período razonable, justificándolo por escrito tras ofrecer una alternativa más flexible",
+    "motivo": "El art. 49 ya no tiene letra g): el permiso parental es ahora la letra c) del apartado 1, con el mismo texto. La respuesta no cambia.",
+    "resumen": "Sin cambio en la respuesta: la Administración puede aplazar el permiso parental un período razonable, justificándolo por escrito y tras ofrecer una alternativa más flexible. Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) está en el art. 49.1.c).",
+    "cita": "«Cuando concurran en ambas personas progenitoras, adoptantes, o acogedoras, por el mismo sujeto y hecho causante, las circunstancias necesarias para tener derecho a este permiso en los que el disfrute del permiso parental en el período solicitado altere seriamente el correcto funcionamiento de la unidad de la administración en la que ambas presten servicios, esta podrá aplazar la concesión del permiso por un período razonable, justificándolo por escrito y después de haber ofrecido una alternativa de disfrute más flexible.» (art. 49.1.c) TREBEP; RDL 42/2026, art. 2.2)",
+    "ref": "17.395",
+    "revisor": "aprobada con cambios: explicación reescrita sin paréntesis anidados (mismo contenido y misma cita literal)"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.e) del TREBEP, en la redacción vigente desde el 23 de octubre de 2026, cuando el hijo a cargo afectado por cáncer u otra enfermedad grave se encuentre en situación de gran discapacidad o gran dependencia que requiera cuidados directos, continuos y permanentes:",
+    "accion": "enunciado",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.1.e), párrafo quinto",
+    "nuevo": {
+      "q": "Según el art. 49.1.e) del TREBEP, cuando el hijo a cargo afectado por cáncer u otra enfermedad grave se encuentre en situación de gran discapacidad o tenga reconocido el grado III de dependencia que requiera cuidados directos, continuos y permanentes:",
+      "exp": "La Ley 4/2026, de 1 de octubre (DF 11.ª), añadió este párrafo al art. 49.e) TREBEP, en vigor desde el 23 de octubre de 2026, y el Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026) lo ha retocado: donde decía «gran dependencia» dice ahora «tenga reconocido el grado III de dependencia». El art. 49.1.e) dispone: «excepcionalmente cuando la persona a cargo se encuentre en situación de gran discapacidad o tenga reconocido el grado III de dependencia que requiera cuidados directos, continuos y permanentes, el derecho a la reducción de jornada podrá prorrogarse más allá de los límites de edad previstos, mientras persista la necesidad de cuidado debidamente acreditada y se mantenga la convivencia con la persona beneficiaria del permiso». Por eso los 23 años (26 con discapacidad de al menos el 65 %) no son un tope absoluto en estos casos. La norma no impone que uno solo de los progenitores reduzca el cien por cien ni crea ninguna excedencia.",
+      "fuente": "Art. 49.1.e), párrafo quinto, TREBEP (RDLeg 5/2015), añadido por la DF 11.ª de la Ley 4/2026 y redactado por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "La reducción podrá prorrogarse más allá de los límites de edad mientras persistan la necesidad y la convivencia",
+    "ahora_respuesta": "La reducción podrá prorrogarse más allá de los límites de edad mientras persistan la necesidad y la convivencia",
+    "motivo": "El enunciado decía «en la redacción vigente desde el 23 de octubre de 2026» y «gran dependencia»; la redacción vigente es la del RDL 42/2026, que exige «tenga reconocido el grado III de dependencia». La respuesta no cambia.",
+    "resumen": "Sin cambio en la respuesta: en casos de especial intensidad asistencial, la reducción de jornada por hijo con cáncer o enfermedad grave puede prorrogarse más allá de los límites de edad. Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) el supuesto es la gran discapacidad o el grado III de dependencia reconocido (antes, «gran dependencia»).",
+    "cita": "«No obstante lo anterior, excepcionalmente cuando la persona a cargo se encuentre en situación de gran discapacidad o tenga reconocido el grado III de dependencia que requiera cuidados directos, continuos y permanentes, el derecho a la reducción de jornada podrá prorrogarse más allá de los límites de edad previstos, mientras persista la necesidad de cuidado debidamente acreditada y se mantenga la convivencia con la persona beneficiaria del permiso.» (art. 49.1.e) TREBEP; RDL 42/2026, art. 2.2)",
+    "ref": "17.360",
+    "revisor": "aprobada"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.e) del TREBEP, en la redacción vigente desde el 23 de octubre de 2026, en los supuestos de especial intensidad asistencial (gran discapacidad o gran dependencia del hijo), ambos progenitores podrán excepcionalmente compartir el porcentaje de reducción de jornada:",
+    "accion": "enunciado",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.1.e), párrafo sexto",
+    "nuevo": {
+      "q": "Según el art. 49.1.e) del TREBEP, en los supuestos de especial intensidad asistencial (gran discapacidad o grado III de dependencia del hijo), ambos progenitores podrán excepcionalmente compartir el porcentaje de reducción de jornada:",
+      "exp": "El párrafo que la Ley 4/2026 (DF 11.ª) añadió al art. 49.e) TREBEP, en vigor desde el 23 de octubre de 2026, y que el Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026) ha retocado, dice ahora que ambos progenitores, adoptantes, guardadores o acogedores permanentes «excepcionalmente podrán compartir el porcentaje de reducción de jornada hasta el máximo de 100% entre las dos personas titulares del permiso, de forma simultánea y proporcional al tiempo de reducción asumido por cada uno de ellos, con independencia de su estado civil». Antes decía «entre los dos progenitores». El tope del 100 % es conjunto, no de cada uno; la reducción es simultánea, no alterna ni sucesiva, y no depende del estado civil.",
+      "fuente": "Art. 49.1.e), párrafo sexto, TREBEP (RDLeg 5/2015), añadido por la DF 11.ª de la Ley 4/2026 y redactado por el art. 2.2 del RDL 42/2026, de 24 de noviembre",
+      "options": [
+        "Hasta el 50 % entre los dos, de forma alterna y por periodos de igual duración para cada uno",
+        "Hasta el 100 % entre los dos, de forma simultánea y proporcional a la reducción de cada uno",
+        "Hasta el 100 % entre los dos, siempre que estén casados o sean pareja de hecho",
+        "Hasta el 100 % cada uno de ellos, de forma sucesiva y sin un límite conjunto"
+      ]
+    },
+    "antes_respuesta": "Hasta el 100 % entre los dos, de forma simultánea y proporcional a la reducción de cada uno",
+    "ahora_respuesta": "Hasta el 100 % entre los dos, de forma simultánea y proporcional a la reducción de cada uno",
+    "motivo": "El enunciado decía «en la redacción vigente desde el 23 de octubre de 2026» y «gran dependencia», y la explicación citaba «entre los dos progenitores»; el RDL 42/2026 cambia esas expresiones por «grado III de dependencia» y «entre las dos personas titulares del permiso». La respuesta no cambia.",
+    "resumen": "Sin cambio en la respuesta: en los supuestos de especial intensidad asistencial los dos titulares pueden repartirse hasta el 100 % de reducción de jornada, de forma simultánea y proporcional. Desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) el supuesto se refiere al grado III de dependencia.",
+    "cita": "«Asimismo, en estos supuestos de especial intensidad asistencial, ambos progenitores, adoptantes, guardadores con fines de adopción o acogedores de carácter permanente, excepcionalmente podrán compartir el porcentaje de reducción de jornada hasta el máximo de 100% entre las dos personas titulares del permiso, de forma simultánea y proporcional al tiempo de reducción asumido por cada uno de ellos, con independencia de su estado civil, con el fin de favorecer la corresponsabilidad en el cuidado sin verse obligados a renunciar ninguno de ellos a su actividad laboral.» (art. 49.1.e) TREBEP; RDL 42/2026, art. 2.2)",
+    "ref": "17.361",
+    "revisor": "aprobada con cambios: se alarga un distractor (índice 0) para que la correcta no destaque por longitud (91 caracteres frente a 82, 78 y 76); la correcta, su índice (1), el enunciado y la explicación propuestos no cambian"
+  },
+  {
+    "tema": 17,
+    "q": "Según el art. 49.e), párrafo primero, del TREBEP, la reducción de jornada por cuidado de hijo afectado por cáncer u otra enfermedad grave podrá mantenerse, como máximo, hasta que el hijo cumpla:",
+    "accion": "explicacion",
+    "norma": "RDLeg 5/2015, texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)",
+    "fecha_cambio": "2026-11-25",
+    "en_vigor": "2026-11-26",
+    "articulo": "art. 49.1.e), párrafos primero a quinto",
+    "nuevo": {
+      "exp": "El art. 49.1.e), párrafo primero, TREBEP (la letra e está ahora en el apartado 1) fija el límite «como máximo, hasta que el hijo o persona que hubiere sido objeto de acogimiento permanente o guarda con fines de adopción cumpla los 23 años», y añade que el mero cumplimiento de los 18 años no extingue la reducción si se mantiene la necesidad de cuidado. Los párrafos siguientes prevén excepciones: hasta los 26 años si antes de los 23 se acredita una discapacidad igual o superior al 65 por ciento y, desde el 23 de octubre de 2026 (Ley 4/2026), una prórroga excepcional más allá de esos límites de edad cuando la persona a cargo se encuentra en situación de gran discapacidad o «tenga reconocido el grado III de dependencia». Esta última expresión procede del Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26 de noviembre de 2026 y pendiente de convalidación por el Congreso a 1 de diciembre de 2026); antes decía «gran dependencia».",
+      "fuente": "Art. 49.1.e), párrafo primero, TREBEP (RDLeg 5/2015), redacción dada por el art. 2.2 del RDL 42/2026, de 24 de noviembre"
+    },
+    "antes_respuesta": "Los 23 años",
+    "ahora_respuesta": "Los 23 años",
+    "motivo": "La respuesta (23 años) no cambia, pero la explicación presentaba como vigente el criterio de «gran dependencia», sustituido por el RDL 42/2026 por «tenga reconocido el grado III de dependencia».",
+    "resumen": "Sin cambio en la respuesta: la reducción de jornada por hijo con cáncer o enfermedad grave llega, como máximo, hasta los 23 años, con las excepciones de los 26 años y de la prórroga excepcional, que desde el 26 de noviembre de 2026 (RDL 42/2026, pendiente de convalidación) se refiere al grado III de dependencia.",
+    "cita": "«[...] y, como máximo, hasta que el hijo o persona que hubiere sido objeto de acogimiento permanente o guarda con fines de adopción cumpla los 23 años.» (art. 49.1.e), párrafo primero) / «[...] cuando la persona a cargo se encuentre en situación de gran discapacidad o tenga reconocido el grado III de dependencia que requiera cuidados directos, continuos y permanentes, el derecho a la reducción de jornada podrá prorrogarse más allá de los límites de edad previstos [...]» (art. 49.1.e), párrafo quinto; RDL 42/2026, art. 2.2)",
+    "ref": "17.394",
+    "revisor": "aprobada"
+  }
+]

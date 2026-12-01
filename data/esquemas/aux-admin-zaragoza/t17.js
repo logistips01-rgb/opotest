@@ -1,7 +1,8 @@
 /* Esquema · Auxiliar Administrativo · Tema 17
    Fuente única: TREBEP (RDLeg 5/2015), texto consolidado BOE-A-2015-11719, arts. 8-54.
-   Redacción en vigor desde el 23-oct-2026: última actualización publicada el 03/10/2026 (Ley 4/2026,
-   DF 11.ª: dos párrafos nuevos en el art. 49.e). La anterior, RDL 9/2025, en vigor el 31-jul-2025.
+   Redacción en vigor desde el 26-nov-2026: última actualización publicada el 25/11/2026 (RDL 42/2026,
+   art. 2: arts. 48 y 49; pendiente de convalidación a 1-dic-2026). La anterior, Ley 4/2026 (DF 11.ª,
+   art. 49.e), en vigor el 23-oct-2026.
    Formato: ver data/esquemas/FORMATO.md */
 registerEsquema('aux-admin-zaragoza', 17, {
   titulo: 'Empleados públicos (I): clases, derechos y deberes',
@@ -14,7 +15,7 @@ registerEsquema('aux-admin-zaragoza', 17, {
     {t: 'Las funciones que implican <b>potestades públicas</b> o la salvaguardia de los intereses generales corresponden <b>exclusivamente a los funcionarios</b>.', a: 'art. 9.2'},
     {t: 'Interinos: cuatro supuestos. Vacante, <b>máximo 3 años</b>; exceso o acumulación de tareas, <b>9 meses dentro de 18</b>.', a: 'art. 10.1'},
     {t: 'Retribuciones <b>básicas</b>: solo sueldo y trienios. <b>Complementarias</b>: puesto, carrera, desempeño y servicios extraordinarios. <b>Dos pagas extraordinarias</b> al año.', a: 'arts. 22-24'},
-    {t: 'Vacaciones: <b>22 días hábiles</b> (el sábado no es hábil). Asuntos particulares: <b>6 días</b>. Nacimiento: <b>19 semanas</b>.', a: 'arts. 48-50'}
+    {t: 'Vacaciones: <b>22 días hábiles</b> (el sábado no es hábil). Asuntos particulares: <b>6 días</b>. Nacimiento: <b>20 semanas</b> por progenitor.', a: 'arts. 48-50'}
   ],
 
   mapa: [
@@ -45,7 +46,7 @@ registerEsquema('aux-admin-zaragoza', 17, {
     {v: '22 días hábiles', d: 'Vacaciones anuales retribuidas', a: 'art. 50.1'},
     {v: '6 días', d: 'Permiso por asuntos particulares, al año', a: 'art. 48.k'},
     {v: '15 días', d: 'Permiso por matrimonio o pareja de hecho', a: 'art. 48.l'},
-    {v: '19 semanas', d: 'Permiso por nacimiento de la madre biológica (32 en monoparentalidad)', a: 'art. 49.a'}
+    {v: '20 semanas', d: 'Permiso por nacimiento de cada progenitor (34 en monoparentalidad)', a: 'art. 49.1.a'}
   ],
 
   secciones: [
@@ -165,33 +166,36 @@ registerEsquema('aux-admin-zaragoza', 17, {
       {tipo: 'tabla', cab: ['Motivo', 'Duración'], filas: [
         ['Accidente o enfermedad graves, hospitalización o intervención con reposo domiciliario: cónyuge, pareja de hecho, primer grado o conviviente que necesite cuidado', '<b>5 días hábiles</b>'],
         ['Lo mismo, familiar de <b>segundo grado</b>', '<b>4 días hábiles</b>'],
-        ['Fallecimiento de cónyuge, pareja de hecho o primer grado', '<b>3 días hábiles</b> en la misma localidad; <b>5</b> en otra'],
-        ['Fallecimiento de familiar de segundo grado', '<b>2 días hábiles</b> en la misma localidad; <b>4</b> en otra'],
+        ['Fallecimiento de cónyuge, pareja de hecho o familiar de primer grado de consanguinidad', '<b>10 días hábiles</b>'],
+        ['Fallecimiento de familiar de primer grado de afinidad o de segundo grado', '<b>3 días hábiles</b> en la misma localidad; <b>5</b> en otra'],
         ['Traslado de domicilio sin cambio de residencia', '1 día'],
         ['Exámenes finales y pruebas definitivas de aptitud', 'Los días de su celebración'],
-        ['Lactancia de hijo menor de 12 meses', '1 hora de ausencia (divisible en dos fracciones) o reducción de jornada equivalente. Se puede acumular en jornadas completas.'],
+        ['Lactancia de hijo menor de 12 meses', '1 hora de ausencia (divisible en dos fracciones) o reducción de jornada equivalente. Se puede acumular en jornadas completas, una vez acabados el descanso obligatorio y el acumulado o interrumpido del permiso por nacimiento o adopción.'],
         ['Hijo prematuro u hospitalizado tras el parto', 'Hasta 2 horas diarias retribuidas, más reducción de hasta 2 horas con descuento'],
         ['Familiar de primer grado con enfermedad muy grave', 'Reducción de hasta el <b>50 %</b>, <b>retribuida</b>, máximo <b>1 mes</b>'],
         ['Asuntos particulares', '<b>6 días</b> al año'],
         ['Matrimonio o pareja de hecho', '<b>15 días</b>']
       ]},
       {tipo: 'lista', items: [
+        {t: 'Fallecimiento: se puede empezar en cualquier momento de las <b>4 semanas</b> siguientes y, si el servicio lo permite, disfrutar de forma discontinua.', a: '48.a bis'},
         {t: 'Guarda legal de menor de <b>12 años</b>, mayor que requiera especial dedicación o persona con discapacidad sin actividad retribuida: reducción de jornada <b>con</b> disminución de retribuciones.', a: '48.h'},
-        {t: 'También por tiempo indispensable: deber inexcusable, exámenes prenatales y preparación al parto, actos preparatorios de la donación de órganos.', a: '48.e, j y m'}
+        {t: 'Mismo derecho para cuidar al cónyuge o pareja de hecho, o a un familiar hasta el segundo grado (incluido el consanguíneo de la pareja de hecho), que no pueda valerse por sí mismo y no tenga actividad retribuida, así como por requerir <b>cuidados paliativos</b>.', a: '48.h'},
+        {t: 'También por tiempo indispensable: deber inexcusable, exámenes prenatales y preparación al parto, actos preparatorios de la donación de órganos.', a: '48.e, j y m'},
+        {t: 'El día en que se practique o autoadministre la <b>prestación de ayuda para morir</b>, si la persona funcionaria ha sido designada para acompañarla.', a: '48.n'}
       ]}
     ]},
 
     {titulo: 'Conciliación, jornada y vacaciones', a: 'arts. 47, 47 bis, 49 y 50', bloques: [
-      {tipo: 'tabla', cab: ['Permiso (art. 49)', 'Regla'], filas: [
-        ['a) Nacimiento, madre biológica', '<b>19 semanas</b> (32 si monoparental). <b>6 semanas</b> obligatorias e ininterrumpidas tras el parto. Prematuro u hospitalizado: + hasta 13 semanas.'],
-        ['b) Adopción, guarda o acogimiento', '19 semanas por adoptante (32 si monoparental). Internacional: además hasta <b>2 meses</b> solo con básicas; puede empezar hasta 4 semanas antes.'],
-        ['c) Progenitor distinto de la madre biológica', '<b>19 semanas</b> (32 si monoparental).'],
+      {tipo: 'tabla', cab: ['Permiso (art. 49.1)', 'Regla'], filas: [
+        ['a) Nacimiento: madre biológica y otro progenitor', '<b>20 semanas</b> cada uno (34 si monoparental): <b>6</b> obligatorias e ininterrumpidas tras el parto; 11 (22) hasta los 12 meses; <b>3</b> (6) de cuidado del menor hasta los 8 años. Prematuro u hospitalizado: + hasta 13 semanas.'],
+        ['b) Adopción, guarda o acogimiento', '20 semanas por adoptante (34 si monoparental). Internacional: además hasta <b>2 meses</b> solo con básicas; puede empezar hasta 4 semanas antes.'],
+        ['c) Permiso parental', '<b>No retribuido</b>, hasta <b>8 semanas</b>, hasta que el menor cumpla 8 años. Preaviso de 15 días.'],
         ['d) Violencia de género o sexual', 'Faltas justificadas. Reducción o reordenación de jornada; retribución íntegra si reduce <b>un tercio o menos</b>.'],
-        ['e) Hijo con cáncer o enfermedad grave', 'Si trabajan ambos progenitores: reducción de <b>al menos la mitad</b> con retribución íntegra, hasta los <b>23 años</b> (26 con discapacidad de al menos el 65 % acreditada antes de los 23).<br>Desde el 23-oct-2026 (Ley 4/2026): con <b>gran discapacidad o gran dependencia</b>, excepcionalmente, puede prorrogarse <b>más allá de esos límites de edad</b>, y ambos progenitores pueden repartirse la reducción hasta el <b>100 %</b>.'],
-        ['g) Permiso parental', '<b>No retribuido</b>, hasta <b>8 semanas</b>, hasta que el menor cumpla 8 años. Preaviso de 15 días.']
+        ['e) Hijo con cáncer o enfermedad grave', 'Si trabajan ambos progenitores, o en monoparentalidad: reducción de <b>al menos la mitad</b> con retribución íntegra, hasta los <b>23 años</b> (26 con discapacidad de al menos el 65 % acreditada antes de los 23).<br>Con <b>gran discapacidad o grado III de dependencia</b>, excepcionalmente, puede prorrogarse <b>más allá de esos límites de edad</b>, y los dos titulares pueden repartirse la reducción hasta el <b>100 %</b> (Ley 4/2026, retocada por el RDL 42/2026).']
       ]},
       {tipo: 'lista', items: [
-        {t: 'Discapacidad del hijo: <b>+2 semanas</b> para ambos progenitores. Parto o adopción múltiple: +1 semana por hijo a partir del segundo, para cada uno.', a: '49.a-c'},
+        {t: 'Reglas comunes de nacimiento y adopción: discapacidad del hijo, <b>+2 semanas</b>, una para cada progenitor (las dos si solo hay uno); lo mismo por cada hijo a partir del segundo en el parto o la adopción múltiple. Disfrute interrumpido: preaviso de 15 días y por semanas completas. Si fallece un progenitor, el otro puede usar la totalidad o lo que reste.', a: '49.2'},
+        {t: 'La semana añadida por el RDL 42/2026 (dos en monoparentalidad) vale para hechos causantes desde el 26-nov-2026 y se puede pedir desde el 1-mar-2027. El RDL estaba pendiente de convalidación a 1-dic-2026.', a: 'RDL 42/2026, DT única'},
         {t: 'Jornada general y especiales: la fija cada Administración, a tiempo completo o parcial. Flexibilidad horaria para quien tenga hijos <b>menores de 12 años</b> o necesidades de cuidado de hijos mayores, cónyuge o pareja, familiares hasta el segundo grado o convivientes que no puedan valerse.', a: '47'},
         {t: 'Teletrabajo: autorizado expresamente, compatible con la modalidad presencial, <b>voluntario y reversible</b> salvo excepción justificada. La Administración da los medios.', a: '47 bis'}
       ]},
@@ -239,7 +243,7 @@ registerEsquema('aux-admin-zaragoza', 17, {
     {x: 'Haber sido eventual puntúa como mérito para acceder', ok: 'Nunca es mérito para el acceso ni para la promoción interna.', a: '12.4'},
     {x: 'Todo empleado público tiene derecho a la inamovilidad', ok: 'Es la inamovilidad en la condición de funcionario de carrera.', a: '14.a'},
     {x: 'Las retribuciones básicas incluyen complementos', ok: 'Solo sueldo y trienios.', a: '23'},
-    {x: 'Fallecimiento de un familiar de segundo grado en la misma localidad: 3 días', ok: '2 días hábiles (4 en otra localidad). Los 3 y 5 días son para cónyuge, pareja o primer grado.', a: '48.a'},
+    {x: 'Fallecimiento del cónyuge o de un hijo: 3 días hábiles, 5 si es en otra localidad', ok: '10 días hábiles, sin distinguir localidad. Los 3 y 5 días son para el primer grado de afinidad y el segundo grado.', a: '48.a bis'},
     {x: 'Enfermedad muy grave de familiar de primer grado: reducción sin sueldo durante 3 meses', ok: 'Hasta el 50 %, retribuida, máximo 1 mes.', a: '48.i'},
     {x: 'Las vacaciones son 22 días naturales', ok: '22 días hábiles; el sábado no cuenta como hábil.', a: '50.1'},
     {x: 'Descontar la jornada no trabajada es una sanción', ok: 'Es una deducción proporcional sin carácter sancionador.', a: '30.1'},
