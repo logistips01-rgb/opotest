@@ -253,28 +253,64 @@
       <div class="question-box">
         <div class="question-tema">Tema ${q.tema} · ${esc(temaTitle(q.tema))}</div>
         <div class="question-text">${esc(q.q)}</div>
-        ${ley ? `<a class="ley-btn" id="btn-ley" href="${esc(ley.url)}" target="_blank" rel="noopener" title="Consultar la ley (no cuenta como acierto)">${icon('ley')}<span>Consultar la ley</span></a>` : ''}
       </div>
       <div class="options">${optHtml}</div>
       <div id="explain-box"></div>
+      ${ley ? botonLey(ley) : ''}
     `;
+    screens.quiz.classList.toggle('con-ley', !!ley);
 
     screens.quiz.querySelectorAll('.option').forEach(btn=>{
       btn.addEventListener('click', ()=>selectOption(btn, q));
     });
     /* Consultar la ley antes de contestar es estudiar, no examinarse: la
-       respuesta de esa pregunta no cuenta como acierto (ver selectOption). */
-    const btnLey = document.getElementById('btn-ley');
-    if(btnLey) btnLey.addEventListener('click', ()=>{
+       respuesta de esa pregunta no cuenta como acierto (ver selectOption).
+       El botón no dice qué artículo abre: eso daría la respuesta. */
+    const fab = document.getElementById('btn-ley');
+    const aviso = document.getElementById('ley-aviso');
+    const marcar = ()=>{ if(!quizState.answered){ quizState.consultada = true; fab && fab.classList.add('usado'); } cerrarAviso(); };
+    const cerrarAviso = ()=>{ if(aviso) aviso.hidden = true; };
+    if(fab) fab.addEventListener('click', ev=>{
       if(quizState.answered) return;
-      quizState.consultada = true;
-      btnLey.classList.add('usado');
+      if(!avisoLeyActivo()){ marcar(); return; }     // abre directamente (es un enlace)
+      ev.preventDefault();
+      aviso.hidden = false;
     });
+    if(aviso){
+      aviso.querySelector('.ley-abrir').addEventListener('click', ()=>{
+        if(aviso.querySelector('input').checked) guardarAvisoLey(false);
+        marcar();
+      });
+      aviso.querySelector('.ley-cancelar').addEventListener('click', cerrarAviso);
+    }
+  }
+
+  /* El aviso «¿Consultar la ley?» se puede desactivar; se recuerda en este
+     dispositivo. */
+  const CLAVE_AVISO_LEY = 'opotest:v1:aviso-ley';
+  function avisoLeyActivo(){ try{ return localStorage.getItem(CLAVE_AVISO_LEY) !== 'no'; }catch(e){ return true; } }
+  function guardarAvisoLey(activo){ try{ localStorage.setItem(CLAVE_AVISO_LEY, activo ? 'si' : 'no'); }catch(e){} }
+
+  function botonLey(ley){
+    return `
+      <a class="ley-fab" id="btn-ley" href="${esc(ley.url)}" target="_blank" rel="noopener" aria-label="Consultar la ley">${icon('ley')}<span>Consultar la ley</span></a>
+      <div class="ley-aviso" id="ley-aviso" role="dialog" aria-label="Consultar la ley" hidden>
+        <b>¿Consultar la ley?</b>
+        <p>Se abrirá la norma de esta pregunta en otra pestaña. Si después aciertas, no contará como acierto ni sumará a la racha.</p>
+        <label><input type="checkbox"> No volver a preguntar</label>
+        <div class="ley-acciones">
+          <button type="button" class="ley-cancelar">Cancelar</button>
+          <a class="ley-abrir" href="${esc(ley.url)}" target="_blank" rel="noopener">Abrir la ley</a>
+        </div>
+      </div>`;
   }
 
   function selectOption(btn, q){
     if(quizState.answered) return;
     quizState.answered = true;
+    const fabLey = document.getElementById('btn-ley'); if(fabLey) fabLey.remove();
+    const avisoLey = document.getElementById('ley-aviso'); if(avisoLey) avisoLey.remove();
+    screens.quiz.classList.remove('con-ley');
     const chosenIdx = parseInt(btn.dataset.idx);
     const isCorrect = chosenIdx === q.correct;
     // Acertar después de mirar la ley no suma acierto ni racha, ni saca la

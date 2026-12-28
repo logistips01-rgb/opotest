@@ -415,16 +415,36 @@ a.mode-btn{text-decoration:none;}
   line-height:1.38;
   letter-spacing:-.01em;
 }
-/* Botón «Consultar la ley»: abre el artículo citado en el texto oficial. */
-.ley-btn{
-  align-self:flex-start;display:inline-grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center;
-  margin-top:2px;padding:7px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);
-  color:var(--teal);text-decoration:none;font-size:13px;font-weight:700;line-height:1.2;max-width:100%;
+/* Botón flotante «Consultar la ley»: fuera de la pregunta y sin decir qué
+   artículo abre, para no dar la respuesta. En el móvil queda encima de la
+   barra inferior; en el ordenador, abajo a la derecha. */
+.ley-fab{
+  position:fixed;z-index:40;right:16px;bottom:calc(84px + env(safe-area-inset-bottom, 0px));
+  display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;
+  background:var(--teal);color:var(--card);text-decoration:none;font-size:14px;font-weight:800;line-height:1;
+  box-shadow:0 8px 22px rgba(0,0,0,.28);
 }
-.ley-btn svg{width:18px;height:18px;grid-row:span 2;}
-.ley-btn small{grid-column:2;font-size:11px;font-weight:500;color:var(--muted);}
-.ley-btn:hover,.ley-btn:focus-visible{border-color:var(--teal);}
-.ley-btn.usado{background:var(--teal-soft);}
+.ley-fab svg{width:20px;height:20px;flex:none;}
+.ley-fab:focus-visible{outline:3px solid var(--teal-soft);outline-offset:2px;}
+.ley-fab.usado{background:var(--card);color:var(--teal);box-shadow:0 0 0 1px var(--line), 0 8px 22px rgba(0,0,0,.2);}
+.screen.con-ley{padding-bottom:84px;}   /* que el botón no tape la última respuesta */
+.ley-aviso{
+  position:fixed;z-index:41;left:16px;right:16px;bottom:calc(142px + env(safe-area-inset-bottom, 0px));
+  max-width:380px;margin-left:auto;padding:16px;border-radius:18px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);box-shadow:0 14px 34px rgba(0,0,0,.32);font-size:14px;line-height:1.4;
+}
+.ley-aviso b{display:block;font-size:15px;margin-bottom:4px;}
+.ley-aviso p{margin:0 0 10px;color:var(--muted);}
+.ley-aviso label{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin-bottom:12px;}
+.ley-acciones{display:flex;gap:8px;}
+.ley-acciones > *{flex:1;text-align:center;padding:10px;border-radius:12px;font-size:14px;font-weight:700;cursor:pointer;text-decoration:none;}
+.ley-cancelar{background:transparent;border:1px solid var(--line);color:var(--ink);font-family:inherit;}
+.ley-abrir{background:var(--teal);color:var(--card);border:1px solid var(--teal);}
+@media (min-width:960px){
+  .ley-fab{right:32px;bottom:28px;}
+  .ley-aviso{left:auto;right:32px;bottom:92px;width:340px;}
+  .screen.con-ley{padding-bottom:40px;}
+}
 .explain a.fuente{display:inline-flex;align-items:center;gap:5px;text-decoration:underline;text-underline-offset:2px;}
 .explain a.fuente svg{width:14px;height:14px;flex:none;}
 .options{display:flex;flex-direction:column;gap:10px;}
