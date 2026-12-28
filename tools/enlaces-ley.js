@@ -34,23 +34,42 @@ const extra = require('./enlaces-extra.json');
    repetirlo si hay que volver a lanzar el script. */
 const os = require('os');
 const CACHE = path.join(os.tmpdir(), 'almitest-indices-boe');
+const INTENTOS = parseInt(process.env.INTENTOS || '40', 10);
+
+function curl(url, json){
+  const args = ['-sS', '-L', '-m', '90'];
+  if(json) args.push('-H', 'Accept: application/json');
+  return execFileSync('curl', args.concat(url), {encoding: 'utf8', maxBuffer: 128*1024*1024, stdio: ['ignore', 'pipe', 'ignore']});
+}
+
+/* Bloques {id, titulo} de una norma consolidada. Prueba primero el índice
+   de la API (ligero) y, si falla, la página act.php completa, alternando. */
 function indice(id){
   fs.mkdirSync(CACHE, {recursive: true});
   const f = path.join(CACHE, id + '.json');
   if(fs.existsSync(f)) return JSON.parse(fs.readFileSync(f, 'utf8'));
-  const url = `https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/${id}/texto/indice`;
-  let ultimo;
-  for(let i = 0; i < 10; i++){
+  for(let i = 0; i < INTENTOS; i++){
     try{
-      const txt = execFileSync('curl', ['-sS', '-L', '-m', '60', '--retry', '3', '--retry-all-errors',
-        '-H', 'Accept: application/json', url], {encoding: 'utf8', maxBuffer: 64*1024*1024});
-      const bloques = JSON.parse(txt).data.bloque;
+      let bloques;
+      if(i % 2 === 0){
+        const txt = curl(`https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/${id}/texto/indice`, true);
+        bloques = JSON.parse(txt).data.bloque.map(b=>({id: b.id, titulo: b.titulo}));
+      } else {
+        const html = curl(`https://www.boe.es/buscar/act.php?id=${id}`, false);
+        if(!html.includes('class="bloque"')) throw new Error('página incompleta');
+        bloques = [];
+        for(const trozo of html.split('<div class="bloque" id="').slice(1)){
+          const h = trozo.match(/<h5 class="articulo">([^<]+)<\/h5>/);
+          if(h) bloques.push({id: trozo.slice(0, trozo.indexOf('"')), titulo: h[1].replace(/&nbsp;/g, ' ')});
+        }
+        if(!html.includes('</html>')) throw new Error('página cortada');
+      }
+      if(!bloques.length) throw new Error('sin bloques');
       fs.writeFileSync(f, JSON.stringify(bloques));
       return bloques;
-    }catch(e){ ultimo = e; }
-    execFileSync('sleep', [String(2 + i*2)]);
+    }catch(e){ execFileSync('sleep', ['4']); }
   }
-  throw ultimo;
+  throw new Error(`sin respuesta del BOE tras ${INTENTOS} intentos`);
 }
 
 const ORDINALES = ['única','primera','segunda','tercera','cuarta','quinta','sexta','séptima','octava','novena','décima',
