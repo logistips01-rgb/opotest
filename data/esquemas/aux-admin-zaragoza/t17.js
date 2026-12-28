@@ -1,8 +1,8 @@
 /* Esquema · Auxiliar Administrativo · Tema 17
    Fuente única: TREBEP (RDLeg 5/2015), texto consolidado BOE-A-2015-11719, arts. 8-54.
    Redacción en vigor desde el 26-nov-2026: última actualización publicada el 25/11/2026 (RDL 42/2026,
-   art. 2: arts. 48 y 49; pendiente de convalidación a 1-dic-2026). La anterior, Ley 4/2026 (DF 11.ª,
-   art. 49.e), en vigor el 23-oct-2026.
+   art. 2: arts. 48 y 49; convalidado por la Diputación Permanente del Congreso el 22-dic-2026, BOE de
+   24-dic-2026). La anterior, Ley 4/2026 (DF 11.ª, art. 49.e), en vigor el 23-oct-2026.
    Formato: ver data/esquemas/FORMATO.md */
 registerEsquema('aux-admin-zaragoza', 17, {
   titulo: 'Empleados públicos (I): clases, derechos y deberes',
@@ -195,7 +195,7 @@ registerEsquema('aux-admin-zaragoza', 17, {
       ]},
       {tipo: 'lista', items: [
         {t: 'Reglas comunes de nacimiento y adopción: discapacidad del hijo, <b>+2 semanas</b>, una para cada progenitor (las dos si solo hay uno); lo mismo por cada hijo a partir del segundo en el parto o la adopción múltiple. Disfrute interrumpido: preaviso de 15 días y por semanas completas. Si fallece un progenitor, el otro puede usar la totalidad o lo que reste.', a: '49.2'},
-        {t: 'La semana añadida por el RDL 42/2026 (dos en monoparentalidad) vale para hechos causantes desde el 26-nov-2026 y se puede pedir desde el 1-mar-2027. El RDL estaba pendiente de convalidación a 1-dic-2026.', a: 'RDL 42/2026, DT única'},
+        {t: 'La semana añadida por el RDL 42/2026 (dos en monoparentalidad) vale para hechos causantes desde el 26-nov-2026 y se puede pedir desde el 1-mar-2027. El RDL fue convalidado por la Diputación Permanente del Congreso el 22-dic-2026 (BOE de 24-dic-2026).', a: 'RDL 42/2026, DT única'},
         {t: 'Jornada general y especiales: la fija cada Administración, a tiempo completo o parcial. Flexibilidad horaria para quien tenga hijos <b>menores de 12 años</b> o necesidades de cuidado de hijos mayores, cónyuge o pareja, familiares hasta el segundo grado o convivientes que no puedan valerse.', a: '47'},
         {t: 'Teletrabajo: autorizado expresamente, compatible con la modalidad presencial, <b>voluntario y reversible</b> salvo excepción justificada. La Administración da los medios.', a: '47 bis'}
       ]},

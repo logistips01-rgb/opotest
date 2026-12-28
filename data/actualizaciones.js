@@ -6,6 +6,236 @@
 window.ACTUALIZACIONES = window.ACTUALIZACIONES || {};
 window.ACTUALIZACIONES["aux-admin-zaragoza"] = [
  {
+  "id": "2026-12-28-ley-12",
+  "fecha": "2026-12-28",
+  "tipo": "ley",
+  "titulo": "Convalidado el Real Decreto-ley 42/2026 (permisos del TREBEP)",
+  "texto": "La Diputación Permanente del Congreso de los Diputados convalidó el 22 de diciembre de 2026 el Real Decreto-ley 42/2026, de 24 de noviembre (BOE de 24-12-2026). Los cambios en los permisos de los arts. 48 y 49 TREBEP, en vigor desde el 26-11-2026, se mantienen. Solo se actualiza el aviso de las explicaciones; ninguna respuesta cambia.",
+  "preguntas": [
+   {
+    "tema": 17,
+    "q": "Según el art. 48 a bis) del TREBEP, en caso de fallecimiento del cónyuge, pareja de hecho o familiar dentro del primer grado de consanguinidad, el permiso será de:",
+    "options": [
+     "Diez días hábiles, cualquiera que sea la localidad del suceso",
+     "Tres días hábiles en la misma localidad y cinco en distinta localidad",
+     "Cinco días hábiles en la misma localidad y diez en distinta localidad",
+     "Quince días hábiles, cualquiera que sea la localidad del suceso"
+    ],
+    "antes": "Diez días hábiles, cualquiera que sea la localidad del suceso",
+    "ahora": "Diez días hábiles, cualquiera que sea la localidad del suceso",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 48.f) del TREBEP, la sustitución del tiempo de lactancia por un permiso retribuido que acumule en jornadas completas el tiempo correspondiente podrá disfrutarse, respecto del permiso por nacimiento o por adopción, guarda o acogimiento:",
+    "options": [
+     "Solo durante las seis semanas de descanso obligatorio inmediatamente posteriores al hecho causante",
+     "Una vez finalizados el descanso obligatorio y el acumulado o interrumpido, incluidas sus ampliaciones",
+     "En cualquier momento antes de que el hijo o la hija cumpla los doce meses de edad",
+     "Solo una vez agotadas también las semanas de cuidado del menor, que pueden llegar a los ocho años"
+    ],
+    "antes": "Una vez finalizados el descanso obligatorio y el acumulado o interrumpido, incluidas sus ampliaciones",
+    "ahora": "Una vez finalizados el descanso obligatorio y el acumulado o interrumpido, incluidas sus ampliaciones",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 48.i) del TREBEP, para atender el cuidado de un familiar de primer grado por razones de enfermedad muy grave, el funcionario puede solicitar una reducción de jornada:",
+    "options": [
+     "De hasta el cincuenta por ciento, con carácter retribuido y por un plazo máximo de un mes",
+     "De hasta el cincuenta por ciento, con disminución proporcional de retribuciones y por un plazo máximo de tres meses",
+     "De hasta un tercio, con carácter retribuido y por un plazo máximo de un mes",
+     "De al menos la mitad, con carácter retribuido y hasta el alta médica del familiar"
+    ],
+    "antes": "De hasta el cincuenta por ciento, con carácter retribuido y por un plazo máximo de un mes",
+    "ahora": "De hasta el cincuenta por ciento, con carácter retribuido y por un plazo máximo de un mes",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.1.a) del TREBEP, en el supuesto de monoparentalidad, por existir una única persona progenitora, el permiso por nacimiento tiene una duración de:",
+    "options": [
+     "Veinte semanas",
+     "Treinta y dos semanas",
+     "Treinta y ocho semanas",
+     "Treinta y cuatro semanas"
+    ],
+    "antes": "Treinta y cuatro semanas",
+    "ahora": "Treinta y cuatro semanas",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.1.a) del TREBEP, del permiso por nacimiento de cada progenitor son obligatorias y deben disfrutarse a jornada completa:",
+    "options": [
+     "Las seis semanas ininterrumpidas inmediatamente posteriores al parto",
+     "Las cuatro semanas ininterrumpidas inmediatamente posteriores al parto",
+     "Las dieciséis primeras semanas del permiso",
+     "Las dos semanas anteriores y las cuatro posteriores al parto"
+    ],
+    "antes": "Las seis semanas ininterrumpidas inmediatamente posteriores al parto",
+    "ahora": "Las seis semanas ininterrumpidas inmediatamente posteriores al parto",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.1.a) del TREBEP, el permiso por nacimiento del progenitor diferente de la madre biológica tendrá, con carácter general, una duración de:",
+    "options": [
+     "Veinte semanas",
+     "Dieciséis semanas",
+     "Diecinueve semanas",
+     "Veintiséis semanas"
+    ],
+    "antes": "Veinte semanas",
+    "ahora": "Veinte semanas",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.a) del TREBEP, en los casos de parto prematuro o en que el neonato deba permanecer hospitalizado a continuación del parto, el permiso por nacimiento para la madre biológica se ampliará en tantos días como el neonato se encuentre hospitalizado, con un máximo de:",
+    "options": [
+     "Seis semanas adicionales",
+     "Trece semanas adicionales",
+     "Diez semanas adicionales",
+     "Dieciséis semanas adicionales"
+    ],
+    "antes": "Trece semanas adicionales",
+    "ahora": "Trece semanas adicionales",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.2 del TREBEP, en el supuesto de discapacidad del hijo o hija en el nacimiento, cuando hay dos personas progenitoras, el permiso por nacimiento tiene una duración adicional de:",
+    "options": [
+     "Dos semanas en total, ambas solo para la madre biológica",
+     "Dos semanas para cada una de las personas progenitoras, cuatro en total",
+     "Dos semanas en total, una para cada una de las personas progenitoras",
+     "Cuatro semanas en total, todas solo para la madre biológica"
+    ],
+    "antes": "Dos semanas en total, una para cada una de las personas progenitoras",
+    "ahora": "Dos semanas en total, una para cada una de las personas progenitoras",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.2 del TREBEP, en el caso del disfrute interrumpido del permiso por nacimiento o por adopción, guarda o acogimiento, para cada período de disfrute se requerirá:",
+    "options": [
+     "Un preaviso de al menos un mes, y se realizará por semanas completas",
+     "Un preaviso de al menos diez días, y podrá realizarse por días sueltos",
+     "Autorización previa del órgano de personal, y se realizará por quincenas",
+     "Un preaviso de al menos quince días, y se realizará por semanas completas"
+    ],
+    "antes": "Un preaviso de al menos quince días, y se realizará por semanas completas",
+    "ahora": "Un preaviso de al menos quince días, y se realizará por semanas completas",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.2 del TREBEP, en caso de fallecimiento de la madre biológica, el otro progenitor:",
+    "options": [
+     "Podrá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso",
+     "No podrá hacer uso del permiso, al ser un derecho intransferible de la madre",
+     "Solo podrá disfrutar las seis semanas de descanso obligatorio que no se consumieron",
+     "Podrá hacer uso de la parte que reste de permiso, con un máximo de diez semanas"
+    ],
+    "antes": "Podrá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso",
+    "ahora": "Podrá hacer uso de la totalidad o, en su caso, de la parte que reste de permiso",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.2 del TREBEP, durante el disfrute del permiso por nacimiento o por adopción, guarda con fines de adopción o acogimiento, ¿se podrá participar en los cursos de formación que convoque la Administración?",
+    "options": [
+     "No, en ningún momento mientras dure el permiso",
+     "Sí, una vez finalizado el período de descanso obligatorio",
+     "Sí, en cualquier momento, incluido el descanso obligatorio",
+     "Sí, pero solo durante las dos últimas semanas del permiso"
+    ],
+    "antes": "Sí, una vez finalizado el período de descanso obligatorio",
+    "ahora": "Sí, una vez finalizado el período de descanso obligatorio",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.1.b) del TREBEP, cuando en la adopción o el acogimiento internacional sea necesario el desplazamiento previo de los adoptantes, guardadores o acogedores al país de origen del adoptado, se tiene derecho, además, a un permiso de:",
+    "options": [
+     "Hasta dos meses, percibiendo las retribuciones íntegras",
+     "Hasta cuatro semanas, percibiendo solo las retribuciones básicas",
+     "Hasta cuatro semanas, percibiendo las retribuciones íntegras",
+     "Hasta dos meses, percibiendo solo las retribuciones básicas"
+    ],
+    "antes": "Hasta dos meses, percibiendo solo las retribuciones básicas",
+    "ahora": "Hasta dos meses, percibiendo solo las retribuciones básicas",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.1.c) del TREBEP, el permiso parental para el cuidado de hijo, hija o menor acogido por tiempo superior a un año, hasta que el menor cumpla ocho años:",
+    "options": [
+     "Es retribuido y su duración no puede superar ocho semanas, continuas o discontinuas",
+     "No tiene carácter retribuido y su duración no puede superar ocho semanas, continuas o discontinuas",
+     "No tiene carácter retribuido y su duración no puede superar dieciséis semanas, continuas o discontinuas",
+     "Es retribuido en sus dos primeras semanas y su duración no puede superar doce semanas"
+    ],
+    "antes": "No tiene carácter retribuido y su duración no puede superar ocho semanas, continuas o discontinuas",
+    "ahora": "No tiene carácter retribuido y su duración no puede superar ocho semanas, continuas o discontinuas",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.1.c) del TREBEP, cuando concurran en ambas personas progenitoras las circunstancias para tener derecho al permiso parental por el mismo sujeto y hecho causante, y su disfrute en el período solicitado altere seriamente el correcto funcionamiento de la unidad en la que ambas presten servicios, la Administración podrá:",
+    "options": [
+     "Denegarlo a uno de los dos progenitores, motivándolo por escrito y oída la Junta de Personal",
+     "Aplazarlo un período razonable, justificándolo por escrito tras ofrecer una alternativa más flexible",
+     "Reducir a la mitad la duración del permiso de cada progenitor, previa comunicación a ambos",
+     "Aplazarlo hasta que el menor cumpla doce años, sin necesidad de justificarlo por escrito"
+    ],
+    "antes": "Aplazarlo un período razonable, justificándolo por escrito tras ofrecer una alternativa más flexible",
+    "ahora": "Aplazarlo un período razonable, justificándolo por escrito tras ofrecer una alternativa más flexible",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.1.e) del TREBEP, cuando el hijo a cargo afectado por cáncer u otra enfermedad grave se encuentre en situación de gran discapacidad o tenga reconocido el grado III de dependencia que requiera cuidados directos, continuos y permanentes:",
+    "options": [
+     "La reducción podrá prorrogarse más allá de los límites de edad mientras persistan la necesidad y la convivencia",
+     "La reducción de jornada se extinguirá en todo caso cuando la persona a cargo cumpla los veintiséis años de edad",
+     "La reducción de jornada será obligatoriamente del cien por cien para uno solo de los progenitores",
+     "El permiso se transformará en una excedencia retribuida sin límite de edad ni de duración"
+    ],
+    "antes": "La reducción podrá prorrogarse más allá de los límites de edad mientras persistan la necesidad y la convivencia",
+    "ahora": "La reducción podrá prorrogarse más allá de los límites de edad mientras persistan la necesidad y la convivencia",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.1.e) del TREBEP, en los supuestos de especial intensidad asistencial (gran discapacidad o grado III de dependencia del hijo), ambos progenitores podrán excepcionalmente compartir el porcentaje de reducción de jornada:",
+    "options": [
+     "Hasta el 50 % entre los dos, de forma alterna y por periodos de igual duración para cada uno",
+     "Hasta el 100 % entre los dos, de forma simultánea y proporcional a la reducción de cada uno",
+     "Hasta el 100 % entre los dos, siempre que estén casados o sean pareja de hecho",
+     "Hasta el 100 % cada uno de ellos, de forma sucesiva y sin un límite conjunto"
+    ],
+    "antes": "Hasta el 100 % entre los dos, de forma simultánea y proporcional a la reducción de cada uno",
+    "ahora": "Hasta el 100 % entre los dos, de forma simultánea y proporcional a la reducción de cada uno",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   },
+   {
+    "tema": 17,
+    "q": "Según el art. 49.e), párrafo primero, del TREBEP, la reducción de jornada por cuidado de hijo afectado por cáncer u otra enfermedad grave podrá mantenerse, como máximo, hasta que el hijo cumpla:",
+    "options": [
+     "Los 23 años",
+     "Los 18 años",
+     "Los 21 años",
+     "Los 25 años"
+    ],
+    "antes": "Los 23 años",
+    "ahora": "Los 23 años",
+    "nota": "Sin cambio en la respuesta: el Real Decreto-ley 42/2026 (en vigor desde el 26 de noviembre de 2026) fue convalidado por la Diputación Permanente del Congreso de los Diputados el 22 de diciembre de 2026 (BOE de 24 de diciembre de 2026). Se actualiza el aviso de la explicación."
+   }
+  ]
+ },
+ {
   "id": "2026-12-01-ley-11",
   "fecha": "2026-12-01",
   "tipo": "ley",
