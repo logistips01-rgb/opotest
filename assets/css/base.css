@@ -441,8 +441,9 @@ a.mode-btn{text-decoration:none;}
 .ley-cancelar{background:transparent;border:1px solid var(--line);color:var(--ink);font-family:inherit;}
 .ley-abrir{background:var(--teal);color:var(--card);border:1px solid var(--teal);}
 @media (min-width:960px){
-  .ley-fab{right:32px;bottom:28px;}
-  .ley-aviso{left:auto;right:32px;bottom:92px;width:340px;}
+  /* dentro del marco de la app (máx. 1200 px) aunque la ventana sea más ancha */
+  .ley-fab{right:max(32px, calc((100vw - 1200px) / 2 + 32px));bottom:28px;}
+  .ley-aviso{left:auto;right:max(32px, calc((100vw - 1200px) / 2 + 32px));bottom:92px;width:340px;}
   .screen.con-ley{padding-bottom:40px;}
 }
 .explain a.fuente{display:inline-flex;align-items:center;gap:5px;text-decoration:underline;text-underline-offset:2px;}
@@ -791,6 +792,9 @@ a.mode-btn{text-decoration:none;}
   /* pregunta, resultados, fallos y progreso: columna de lectura */
   .pg-test #screen-quiz > *,
   .pg-test #screen-result > *{width:100%;max-width:780px;margin-left:auto;margin-right:auto;}
+  /* el botón de la ley y su aviso flotan: no siguen la columna de lectura */
+  .pg-test #screen-quiz > .ley-fab{width:auto;max-width:none;margin:0;}
+  .pg-test #screen-quiz > .ley-aviso{width:340px;max-width:none;margin:0;}
   .question-text{font-size:20px;}
   .option{font-size:16px;padding:14px 16px;}
   .kbd-hint{display:block;font-size:12px;color:var(--muted);}
