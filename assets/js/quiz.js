@@ -253,7 +253,7 @@
       <div class="question-box">
         <div class="question-tema">Tema ${q.tema} · ${esc(temaTitle(q.tema))}</div>
         <div class="question-text">${esc(q.q)}</div>
-        ${ley ? `<a class="ley-btn" id="btn-ley" href="${esc(ley.url)}" target="_blank" rel="noopener" title="${esc(ley.texto)}">${icon('ley')}<span>Consultar la ley</span><small>${esc(ley.texto)}</small></a>` : ''}
+        ${ley ? `<a class="ley-btn" id="btn-ley" href="${esc(ley.url)}" target="_blank" rel="noopener" title="Consultar la ley (no cuenta como acierto)">${icon('ley')}<span>Consultar la ley</span></a>` : ''}
       </div>
       <div class="options">${optHtml}</div>
       <div id="explain-box"></div>
