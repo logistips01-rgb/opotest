@@ -152,7 +152,7 @@
    "nombre": "Reglamento Orgánico de los Órganos Territoriales y de Participación Ciudadana (ROTPC)",
    "alias": [
     "ROTPC",
-    "Órganos Territoriales y de Participación"
+    "Órganos Territoriales y (?:de )?Participación"
    ],
    "url": "https://www.zaragoza.es/sede/servicio/normativa/109",
    "fragmento": "Art. {n}."

@@ -78,12 +78,16 @@ const ORDINALES = ['única','primera','segunda','tercera','cuarta','quinta','sex
 /* «Artículo 48 bis.» -> "48 bis"; «Disposición adicional segunda.» -> "da segunda". */
 function clave(titulo){
   const t = titulo.replace(/\s+/g, ' ').trim();
-  let m = t.match(/^Art[ií]culo (\d+)(?: (bis|ter|quater|quinquies|sexies|septies))?\b/i);
+  // El BOE titula «Artículo 48.» en unas normas y «Art. 48.» en otras.
+  let m = t.match(/^Art(?:[ií]culo|\.)\s*(\d+)(?:\s*(bis|ter|quater|quinquies|sexies|septies))?\b/i);
   if(m) return m[2] ? `${m[1]} ${m[2].toLowerCase()}` : m[1];
-  m = t.match(/^Disposici[oó]n (adicional|transitoria|derogatoria|final) ([a-záéíóúñ]+(?: [a-záéíóúñ]+)?)/i);
+  if(/^Pre[áa]mbulo/i.test(t)) return 'preámbulo';
+  m = t.match(/^Disposici[oó]n (adicional|transitoria|derogatoria|final)\s*([a-záéíóúñ]+)?/i);
   if(m){
     const tipo = {adicional:'da', transitoria:'dt', derogatoria:'dd', final:'df'}[m[1].toLowerCase()];
-    return `${tipo} ${m[2].toLowerCase()}`;
+    // «Disposición derogatoria.» sin ordinal es la única que hay.
+    const ord = m[2] && ORDINALES.includes(m[2].toLowerCase()) ? m[2].toLowerCase() : 'única';
+    return `${tipo} ${ord}`;
   }
   return null;
 }

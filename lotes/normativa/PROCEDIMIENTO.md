@@ -30,9 +30,12 @@ si ha cambiado, se actualizan las preguntas y los esquemas. La usuaria lo ve en 
       norma, el artículo, un resumen claro del cambio y la lista de preguntas
       (`{tema, q, options, antes, ahora}`). Esas preguntas se pueden practicar desde la app.
    7. `node tools/validar.js` y `node tools/validar-esquemas.js` tienen que dar «Todo correcto».
-   8. `node tools/vigilar-normas.js --actualizar`. Guarda la foto nueva y el informe en
+   8. Si cambian artículos de una norma (sobre todo si se añaden o renumeran), regenera los
+      enlaces del botón «Consultar la ley»: `node tools/enlaces-ley.js` y comprueba con
+      `node tools/probar-enlaces.js` que no baja el número de preguntas con enlace exacto.
+   9. `node tools/vigilar-normas.js --actualizar`. Guarda la foto nueva y el informe en
       `lotes/normativa/`.
-   9. Commit y push con un mensaje que diga qué norma ha cambiado y cuántas preguntas se han tocado.
+   10. Commit y push con un mensaje que diga qué norma ha cambiado y cuántas preguntas se han tocado.
 5. Normas sin texto consolidado (Decreto 347/2002 de Aragón, ROTPC, Manual de Atención, Plan de
    Igualdad): el informe recuerda dónde mirarlas. Si una ha cambiado, se procede igual.
 6. Nunca se borra contenido. Lo que deja de valer se archiva en `data/reserva/`.
