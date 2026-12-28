@@ -222,6 +222,8 @@
     const i = quizState.index;
     const q = qs[i];
     quizState.answered = false;
+    quizState.consultada = false;
+    const ley = window.Ley ? window.Ley.enlace(q.fuente) : null;
 
     const pct = Math.round((i/qs.length)*100);
     // Hasta 30 preguntas se ve un segmento por pregunta; con más (un tema
@@ -251,6 +253,7 @@
       <div class="question-box">
         <div class="question-tema">Tema ${q.tema} · ${esc(temaTitle(q.tema))}</div>
         <div class="question-text">${esc(q.q)}</div>
+        ${ley ? `<a class="ley-btn" id="btn-ley" href="${esc(ley.url)}" target="_blank" rel="noopener" title="${esc(ley.texto)}">${icon('ley')}<span>Consultar la ley</span><small>${esc(ley.texto)}</small></a>` : ''}
       </div>
       <div class="options">${optHtml}</div>
       <div id="explain-box"></div>
@@ -259,6 +262,14 @@
     screens.quiz.querySelectorAll('.option').forEach(btn=>{
       btn.addEventListener('click', ()=>selectOption(btn, q));
     });
+    /* Consultar la ley antes de contestar es estudiar, no examinarse: la
+       respuesta de esa pregunta no cuenta como acierto (ver selectOption). */
+    const btnLey = document.getElementById('btn-ley');
+    if(btnLey) btnLey.addEventListener('click', ()=>{
+      if(quizState.answered) return;
+      quizState.consultada = true;
+      btnLey.classList.add('usado');
+    });
   }
 
   function selectOption(btn, q){
@@ -266,6 +277,11 @@
     quizState.answered = true;
     const chosenIdx = parseInt(btn.dataset.idx);
     const isCorrect = chosenIdx === q.correct;
+    // Acertar después de mirar la ley no suma acierto ni racha, ni saca la
+    // pregunta de «Repasar mis fallos»; fallar cuenta como un fallo normal.
+    const consultada = quizState.consultada;
+    const acierto = isCorrect && !consultada;
+    const ley = window.Ley ? window.Ley.enlace(q.fuente) : null;
 
     screens.quiz.querySelectorAll('.option').forEach(o=>{
       o.classList.add('disabled');
@@ -274,12 +290,14 @@
       else if(idx === chosenIdx){ o.classList.add('wrong'); o.insertAdjacentHTML('beforeend','<em>Tu respuesta</em>'); }
     });
 
-    if(isCorrect) quizState.correctCount++;
-    else quizState.sessionFails.push({tema:q.tema, q:q.q, chosen:q.options[chosenIdx], correct:q.options[q.correct]});
+    if(acierto) quizState.correctCount++;
+    else if(!isCorrect) quizState.sessionFails.push({tema:q.tema, q:q.q, chosen:q.options[chosenIdx], correct:q.options[q.correct]});
 
     /* racha de aciertos seguidos (persistente, ver storage.js) */
     let hito = null;
-    if(isCorrect){
+    if(consultada && isCorrect){
+      // ni suma ni rompe la racha
+    } else if(isCorrect){
       state.streak = (state.streak || 0) + 1;
       if(state.streak > (state.bestStreak || 0)) state.bestStreak = state.streak;
       hito = hitoDeRacha(state.streak);
@@ -289,7 +307,7 @@
 
     // progreso persistente
     const s = state.progress[q.tema] || {seen:0, correct:0};
-    s.seen++; if(isCorrect) s.correct++;
+    s.seen++; if(acierto) s.correct++;
     state.progress[q.tema] = s;
 
     const hoy = window.OpoStore.hoy();
@@ -302,7 +320,7 @@
       if(!state.failHistory.some(f=>mismoFallo(f, q.tema, q.q, solucion))){
         state.failHistory.push({tema:q.tema, q:q.q, sol:solucion});
       }
-    } else {
+    } else if(acierto){
       state.failHistory = state.failHistory.filter(f=>!mismoFallo(f, q.tema, q.q, solucion));
     }
     saveState();
@@ -311,8 +329,8 @@
        la explicación para que quepa, el artículo citado no debe perderse. */
     document.getElementById('explain-box').innerHTML = `
       <div class="explain">
-        <div class="verdict ${isCorrect?'ok':'ko'}">${isCorrect ? 'Correcto' : 'Incorrecto'}</div>
-        ${q.fuente ? `<div class="fuente">${esc(q.fuente)}</div>` : ''}
+        <div class="verdict ${isCorrect?'ok':'ko'}">${isCorrect ? (consultada ? 'Correcto, con la ley delante (no cuenta como acierto)' : 'Correcto') : 'Incorrecto'}</div>
+        ${q.fuente ? (ley ? `<a class="fuente" href="${esc(ley.url)}" target="_blank" rel="noopener" title="${esc(ley.texto)}">${esc(q.fuente)} ${icon('ley')}</a>` : `<div class="fuente">${esc(q.fuente)}</div>`) : ''}
         <div class="explain-text">${esc(q.exp||'')}</div>
       </div>
       <button class="next-btn" id="btn-next">${quizState.index+1 < quizState.questions.length ? 'Siguiente' : 'Ver resultados'}</button>

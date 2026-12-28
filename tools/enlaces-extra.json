@@ -1,0 +1,177 @@
+{
+ "_comentario": [
+  "Normas y documentos que cita el banco y que no están en normas-vigiladas.json.",
+  "tools/enlaces-ley.js junta las dos listas y genera data/enlaces-ley.js, que usa el botón",
+  "«Consultar la ley» de los tests.",
+  "consolidada: true  -> texto consolidado del BOE (act.php), con enlace al artículo exacto.",
+  "consolidada: false -> solo el diario oficial o un documento municipal: el enlace lleva un",
+  "                      fragmento de texto (#:~:text=) o el número de página (#page=) para",
+  "                      saltar al punto citado cuando el navegador lo admite.",
+  "Los identificadores BOE se comprobaron contra el título en la API de datos abiertos.",
+  "fragmento: texto que busca el navegador para saltar al punto citado; {n} es el número de artículo o regla (comprobado en cada página oficial).",
+  "paginas: el enlace abre el PDF en la página que cita la fuente («pág. N»). El banco usa casi siempre la numeración del lector de PDF; en el Plan de Igualdad algunas preguntas usan la impresa en la cabecera, que va una por detrás."
+ ],
+ "normas": [
+  {
+   "id": "BOE-A-1995-8730",
+   "nombre": "RD 365/1995, Reglamento de Situaciones Administrativas",
+   "alias": [
+    "RD 365/1995",
+    "Real Decreto 365/1995"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-2018-3760",
+   "nombre": "RD 128/2018, funcionarios con habilitación nacional",
+   "alias": [
+    "RD 128/2018",
+    "Real Decreto 128/2018"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-1986-10798",
+   "nombre": "RD 861/1986, retribuciones de los funcionarios locales",
+   "alias": [
+    "RD 861/1986",
+    "Real Decreto 861/1986"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-1991-15126",
+   "nombre": "RD 896/1991, selección de funcionarios locales",
+   "alias": [
+    "RD 896/1991",
+    "Real Decreto 896/1991"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-1986-21944",
+   "nombre": "RD 1690/1986, Reglamento de Población y Demarcación Territorial",
+   "alias": [
+    "RPDT",
+    "RD 1690/1986"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-2008-19916",
+   "nombre": "Orden EHA/3565/2008, estructura de los presupuestos locales",
+   "alias": [
+    "EHA/3565/2008"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-2019-7785",
+   "nombre": "Ley 5/2019 de Aragón, derechos de las personas con discapacidad",
+   "alias": [
+    "Ley 5/2019"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-2009-7196",
+   "nombre": "Ley 1/2009 de Aragón, del Consejo Consultivo",
+   "alias": [
+    "Ley 1/2009"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-1998-16718",
+   "nombre": "Ley 29/1998, de la Jurisdicción Contencioso-administrativa",
+   "alias": [
+    "LJCA",
+    "Ley 29/1998"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-2023-23537",
+   "nombre": "RD 829/2023, reestructuración de los departamentos ministeriales",
+   "alias": [
+    "RD 829/2023"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-1995-24292",
+   "nombre": "Ley 31/1995, de Prevención de Riesgos Laborales",
+   "alias": [
+    "Ley 31/1995",
+    "LPRL"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-2003-23186",
+   "nombre": "Ley 58/2003, General Tributaria",
+   "alias": [
+    "Ley 58/2003",
+    "\\bLGT\\b"
+   ],
+   "consolidada": true
+  },
+  {
+   "id": "BOE-A-2013-10268",
+   "nombre": "Orden HAP/1781/2013, Instrucción del modelo normal de contabilidad local",
+   "alias": [
+    "HAP/1781/2013",
+    "\\bICAL\\b"
+   ],
+   "consolidada": false,
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2013-10268",
+   "fragmento": "Regla {n}."
+  },
+  {
+   "id": "BOE-A-1978-27525",
+   "nombre": "RD 2560/1978, por el que se somete a referéndum el proyecto de Constitución",
+   "alias": [
+    "2560/1978"
+   ],
+   "consolidada": false,
+   "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1978-27525"
+  }
+ ],
+ "documentos": [
+  {
+   "nombre": "Decreto 347/2002 de Aragón, Reglamento de Bienes, Actividades, Servicios y Obras (BOA)",
+   "alias": [
+    "Decreto 347/2002",
+    "RBASO",
+    "Reglamento de Bienes, Actividades, Servicios"
+   ],
+   "url": "https://www.boa.aragon.es/eli/es-ar/d/2002/11/19/347/dof/spa/html",
+   "fragmento": "Artículo {n}.-"
+  },
+  {
+   "nombre": "Reglamento Orgánico de los Órganos Territoriales y de Participación Ciudadana (ROTPC)",
+   "alias": [
+    "ROTPC",
+    "Órganos Territoriales y de Participación"
+   ],
+   "url": "https://www.zaragoza.es/sede/servicio/normativa/109",
+   "fragmento": "Art. {n}."
+  },
+  {
+   "nombre": "Manual de Atención a la Ciudadanía del Ayuntamiento de Zaragoza (2018)",
+   "alias": [
+    "Manual de Atenci[oó]n"
+   ],
+   "url": "tools/temarios/manual-atencion-ciudadania-zaragoza-2018.pdf",
+   "paginas": true
+  },
+  {
+   "nombre": "II Plan de Igualdad del Ayuntamiento de Zaragoza 2024-2027",
+   "alias": [
+    "Plan de Igualdad"
+   ],
+   "url": "tools/temarios/plan-igualdad-zaragoza-2024-2027.pdf",
+   "paginas": true
+  }
+ ]
+}

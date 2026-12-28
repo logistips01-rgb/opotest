@@ -415,6 +415,18 @@ a.mode-btn{text-decoration:none;}
   line-height:1.38;
   letter-spacing:-.01em;
 }
+/* Botón «Consultar la ley»: abre el artículo citado en el texto oficial. */
+.ley-btn{
+  align-self:flex-start;display:inline-grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center;
+  margin-top:2px;padding:7px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);
+  color:var(--teal);text-decoration:none;font-size:13px;font-weight:700;line-height:1.2;max-width:100%;
+}
+.ley-btn svg{width:18px;height:18px;grid-row:span 2;}
+.ley-btn small{grid-column:2;font-size:11px;font-weight:500;color:var(--muted);}
+.ley-btn:hover,.ley-btn:focus-visible{border-color:var(--teal);}
+.ley-btn.usado{background:var(--teal-soft);}
+.explain a.fuente{display:inline-flex;align-items:center;gap:5px;text-decoration:underline;text-underline-offset:2px;}
+.explain a.fuente svg{width:14px;height:14px;flex:none;}
 .options{display:flex;flex-direction:column;gap:10px;}
 .option{
   display:grid;
