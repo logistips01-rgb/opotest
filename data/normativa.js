@@ -2,7 +2,7 @@
    Fecha de la última comprobación de la normativa y fecha de la última
    modificación de cada norma según el BOE consolidado. */
 window.NORMATIVA = {
- "comprobado": "2026-12-01",
+ "comprobado": "2027-01-01",
  "normas": [
   {
    "nombre": "Constitución Española",
