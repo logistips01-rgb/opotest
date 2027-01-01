@@ -49,7 +49,7 @@ function fecha(aaaammdd){
    la conexión, así que se reintenta con espera creciente. */
 function getJSON(url){
   let ultimo;
-  for(let i = 0; i < 5; i++){
+  for(let i = 0; i < 30; i++){
     try{
       const out = execFileSync('curl', ['-sS', '-m', '90', '-H', 'Accept: application/json', url], {encoding:'utf8', maxBuffer: 64*1024*1024});
       const j = JSON.parse(out);
@@ -57,7 +57,7 @@ function getJSON(url){
       return j.data;
     }catch(e){
       ultimo = e;
-      execFileSync('sleep', [String(2 ** (i + 1))]);
+      execFileSync('sleep', [String(Math.min(2 ** (i + 1), 10))]);
     }
   }
   throw new Error(`No se pudo consultar ${url}: ${ultimo.message}`);
